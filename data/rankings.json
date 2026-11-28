@@ -2,8 +2,8 @@
   "schema": 1,
   "sample": false,
   "guild": "La Legión del Asado",
-  "generated": 1795871135,
-  "generatedBy": "Señor Carbón",
+  "generated": 1795884248,
+  "generatedBy": "「GM」Mouse",
   "month": "2026-11",
   "rankings": {
     "asador": [
@@ -23,9 +23,9 @@
         "points": 60
       },
       {
-        "class": "PALADIN",
+        "class": "WARRIOR",
         "name": "Pefeeto",
-        "points": 50
+        "points": 51
       },
       {
         "class": "DRUID",
@@ -43,6 +43,11 @@
         "points": 21
       },
       {
+        "class": "SHAMAN",
+        "name": "Chozen",
+        "points": 18
+      },
+      {
         "class": "WARRIOR",
         "name": "Inrarmir",
         "points": 15
@@ -51,6 +56,11 @@
         "class": "PRIEST",
         "name": "Sor",
         "points": 14
+      },
+      {
+        "class": "WARLOCK",
+        "name": "Nasferath",
+        "points": 13
       },
       {
         "class": "DRUID",
@@ -89,22 +99,12 @@
       },
       {
         "class": "PALADIN",
-        "name": "Alucard",
-        "points": 1
-      },
-      {
-        "class": "ROGUE",
         "name": "El",
-        "points": 1
+        "points": 2
       },
       {
-        "class": "PRIEST",
-        "name": "Hotpants",
-        "points": 1
-      },
-      {
-        "class": "WARRIOR",
-        "name": "Hrafna",
+        "class": "PALADIN",
+        "name": "Alucard",
         "points": 1
       }
     ],
@@ -128,9 +128,9 @@
         "rank": "Parrillero"
       },
       {
-        "class": "PALADIN",
+        "class": "WARRIOR",
         "name": "Pefeeto",
-        "points": 50,
+        "points": 51,
         "rank": "Carbonero"
       },
       {
@@ -152,6 +152,12 @@
         "rank": "Carbonero"
       },
       {
+        "class": "SHAMAN",
+        "name": "Chozen",
+        "points": 18,
+        "rank": "Pinche"
+      },
+      {
         "class": "WARRIOR",
         "name": "Inrarmir",
         "points": 15,
@@ -161,6 +167,12 @@
         "class": "PRIEST",
         "name": "Sor",
         "points": 14,
+        "rank": "Pinche"
+      },
+      {
+        "class": "WARLOCK",
+        "name": "Nasferath",
+        "points": 13,
         "rank": "Pinche"
       },
       {
@@ -207,25 +219,13 @@
       },
       {
         "class": "PALADIN",
-        "name": "Alucard",
-        "points": 1,
-        "rank": "Pinche"
-      },
-      {
-        "class": "ROGUE",
         "name": "El",
-        "points": 1,
+        "points": 2,
         "rank": "Pinche"
       },
       {
-        "class": "PRIEST",
-        "name": "Hotpants",
-        "points": 1,
-        "rank": "Pinche"
-      },
-      {
-        "class": "WARRIOR",
-        "name": "Hrafna",
+        "class": "PALADIN",
+        "name": "Alucard",
         "points": 1,
         "rank": "Pinche"
       }
@@ -277,7 +277,7 @@
         "name": "Shimone"
       },
       {
-        "class": "ROGUE",
+        "class": "PALADIN",
         "deaths": 126,
         "name": "El"
       },
@@ -297,6 +297,11 @@
         "name": "Che"
       },
       {
+        "class": "MAGE",
+        "deaths": 113,
+        "name": "Mateo"
+      },
+      {
         "class": "ROGUE",
         "deaths": 110,
         "name": "Azul"
@@ -305,11 +310,6 @@
         "class": "SHAMAN",
         "deaths": 106,
         "name": "Javierr"
-      },
-      {
-        "class": "MAGE",
-        "deaths": 106,
-        "name": "Mateo"
       },
       {
         "class": "WARLOCK",
@@ -451,6 +451,11 @@
         "name": "Lapa"
       },
       {
+        "class": "PALADIN",
+        "level": 53,
+        "name": "El"
+      },
+      {
         "class": "WARRIOR",
         "level": 53,
         "name": "Obywan"
@@ -459,11 +464,6 @@
         "class": "PALADIN",
         "level": 51,
         "name": "Kelvan"
-      },
-      {
-        "class": "ROGUE",
-        "level": 50,
-        "name": "El"
       },
       {
         "class": "WARRIOR",
@@ -521,6 +521,11 @@
         "name": "Fek"
       },
       {
+        "class": "PALADIN",
+        "level": 46,
+        "name": "Rar"
+      },
+      {
         "class": "DRUID",
         "level": 45,
         "name": "Galardriel"
@@ -529,11 +534,6 @@
         "class": "MAGE",
         "level": 45,
         "name": "Ram"
-      },
-      {
-        "class": "PALADIN",
-        "level": 45,
-        "name": "Rar"
       }
     ],
     "logros": [
@@ -543,6 +543,13 @@
         "month": 21,
         "name": "Geralt",
         "points": 21
+      },
+      {
+        "class": "SHAMAN",
+        "count": 9,
+        "month": 18,
+        "name": "Chozen",
+        "points": 18
       },
       {
         "class": "PRIEST",
@@ -564,6 +571,13 @@
         "month": 6,
         "name": "Gaha",
         "points": 6
+      },
+      {
+        "class": "WARLOCK",
+        "count": 4,
+        "month": 13,
+        "name": "Nasferath",
+        "points": 13
       },
       {
         "class": "DRUID",
@@ -594,6 +608,20 @@
         "points": 1
       },
       {
+        "class": "WARRIOR",
+        "count": 1,
+        "month": 1,
+        "name": "Bartholomew",
+        "points": 1
+      },
+      {
+        "class": "DRUID",
+        "count": 1,
+        "month": 1,
+        "name": "Bubumki",
+        "points": 1
+      },
+      {
         "class": "DRUID",
         "count": 1,
         "month": 1,
@@ -601,10 +629,24 @@
         "points": 1
       },
       {
+        "class": "PALADIN",
+        "count": 1,
+        "month": 1,
+        "name": "El",
+        "points": 1
+      },
+      {
         "class": "DRUID",
         "count": 1,
         "month": 1,
         "name": "Galardriel",
+        "points": 1
+      },
+      {
+        "class": "WARRIOR",
+        "count": 1,
+        "month": 1,
+        "name": "Gerardo",
         "points": 1
       },
       {
@@ -622,7 +664,7 @@
         "points": 1
       },
       {
-        "class": "PRIEST",
+        "class": "PALADIN",
         "count": 1,
         "month": 1,
         "name": "Light",
@@ -633,13 +675,6 @@
         "count": 1,
         "month": 1,
         "name": "Mate",
-        "points": 1
-      },
-      {
-        "class": "PALADIN",
-        "count": 1,
-        "month": 1,
-        "name": "Rar",
         "points": 1
       }
     ]
@@ -685,138 +720,138 @@
   "ultimasMuertes": [
     {
       "class": "PRIEST",
-      "level": 26,
-      "name": "Sor",
+      "level": 33,
+      "name": "Elprofesor",
       "pvp": false,
-      "sub": "Torre de Althalaxx",
-      "ts": 1795870496,
-      "zone": "Costa Oscura"
-    },
-    {
-      "class": "PRIEST",
-      "level": 41,
-      "name": "Light",
-      "pvp": false,
-      "sub": "Boulder'gor",
-      "ts": 1795864733,
-      "zone": "Arathi Highlands"
+      "sub": "",
+      "ts": 1795884156,
+      "zone": "Hillsbrad Foothills"
     },
     {
       "class": "PALADIN",
-      "level": 33,
-      "name": "Alucard",
+      "level": 48,
+      "name": "Sir",
       "pvp": false,
-      "sub": "",
-      "ts": 1795864683,
+      "sub": "Ruinas de Zul'Mamwe",
+      "ts": 1795883357,
       "zone": "Vega de Tuercespina"
-    },
-    {
-      "class": "PALADIN",
-      "level": 33,
-      "name": "Alucard",
-      "pvp": false,
-      "sub": "",
-      "ts": 1795864130,
-      "zone": "Vega de Tuercespina"
-    },
-    {
-      "class": "WARRIOR",
-      "level": 37,
-      "name": "Hrafna",
-      "pvp": false,
-      "sub": "Horado Rajacieno",
-      "ts": 1795845525,
-      "zone": "Los Baldíos"
     },
     {
       "class": "ROGUE",
       "level": 40,
       "name": "El",
       "pvp": false,
-      "sub": "Playa Tenebruma",
-      "ts": 1795845009,
+      "sub": "Cueva Niebla Negra",
+      "ts": 1795882870,
       "zone": "Marjal Revolcafango"
     },
     {
-      "class": "WARRIOR",
-      "level": 40,
-      "name": "Bartholomew",
+      "class": "PRIEST",
+      "level": 41,
+      "name": "Light",
       "pvp": false,
-      "sub": "Granja de Elbrim",
-      "ts": 1795844807,
-      "zone": "Claros del Río"
-    },
-    {
-      "class": "WARRIOR",
-      "level": 37,
-      "name": "Hrafna",
-      "pvp": false,
-      "sub": "Baldíos del Sur",
-      "ts": 1795844266,
-      "zone": "Los Baldíos"
-    },
-    {
-      "class": "WARRIOR",
-      "level": 37,
-      "name": "Hrafna",
-      "pvp": false,
-      "sub": "Camino del Oro Sur",
-      "ts": 1795844067,
-      "zone": "Los Baldíos"
-    },
-    {
-      "class": "WARRIOR",
-      "level": 40,
-      "name": "Bartholomew",
-      "pvp": false,
-      "sub": "Claro Soleado",
-      "ts": 1795843903,
-      "zone": "Claros del Río"
-    },
-    {
-      "class": "HUNTER",
-      "level": 32,
-      "name": "Geralt",
-      "pvp": false,
-      "sub": "Cavernas de Brazanegra",
-      "ts": 1795843691,
-      "zone": "Cavernas de Brazanegra"
-    },
-    {
-      "class": "DRUID",
-      "level": 22,
-      "name": "Sospollo",
-      "pvp": false,
-      "sub": "Cavernas de Brazanegra",
-      "ts": 1795843677,
-      "zone": "Cavernas de Brazanegra"
-    },
-    {
-      "class": "HUNTER",
-      "level": 39,
-      "name": "Mistercap",
-      "pvp": false,
-      "sub": "Aserradero de Turner",
-      "ts": 1795843006,
-      "zone": "Claros del Río"
-    },
-    {
-      "class": "DRUID",
-      "level": 22,
-      "name": "Sospollo",
-      "pvp": false,
-      "sub": "Cavernas de Brazanegra",
-      "ts": 1795842702,
-      "zone": "Cavernas de Brazanegra"
+      "sub": "",
+      "ts": 1795882626,
+      "zone": "Arathi Highlands"
     },
     {
       "class": "PRIEST",
-      "level": 40,
+      "level": 41,
       "name": "Light",
       "pvp": false,
-      "sub": "Quel'Danil Lodge",
-      "ts": 1795842660,
-      "zone": "The Hinterlands"
+      "sub": "",
+      "ts": 1795882585,
+      "zone": "Arathi Highlands"
+    },
+    {
+      "class": "WARRIOR",
+      "level": 37,
+      "name": "Hrafna",
+      "pvp": false,
+      "sub": "",
+      "ts": 1795881704,
+      "zone": "Claros de Tirisfal"
+    },
+    {
+      "class": "WARRIOR",
+      "level": 37,
+      "name": "Hrafna",
+      "pvp": false,
+      "sub": "El Baluarte",
+      "ts": 1795881540,
+      "zone": "Tierras de la Peste del Oeste"
+    },
+    {
+      "class": "WARLOCK",
+      "level": 48,
+      "name": "Nasferath",
+      "pvp": false,
+      "sub": "Dire Maul",
+      "ts": 1795881519,
+      "zone": "Feralas"
+    },
+    {
+      "class": "WARRIOR",
+      "level": 37,
+      "name": "Hrafna",
+      "pvp": false,
+      "sub": "",
+      "ts": 1795881358,
+      "zone": "Tierras de la Peste del Oeste"
+    },
+    {
+      "class": "WARRIOR",
+      "level": 41,
+      "name": "Bartholomew",
+      "pvp": false,
+      "sub": "",
+      "ts": 1795880574,
+      "zone": "Claros del Río"
+    },
+    {
+      "class": "WARRIOR",
+      "level": 41,
+      "name": "Bartholomew",
+      "pvp": false,
+      "sub": "",
+      "ts": 1795879643,
+      "zone": "Claros del Río"
+    },
+    {
+      "class": "WARRIOR",
+      "level": 40,
+      "name": "Bartholomew",
+      "pvp": false,
+      "sub": "",
+      "ts": 1795879282,
+      "zone": "Claros del Río"
+    },
+    {
+      "class": "SHAMAN",
+      "level": 16,
+      "name": "Chozen",
+      "pvp": false,
+      "sub": "",
+      "ts": 1795879183,
+      "zone": "Costa Oscura"
+    },
+    {
+      "class": "PRIEST",
+      "level": 26,
+      "name": "Sor",
+      "pvp": false,
+      "sub": "Ruinas de Mathystra",
+      "ts": 1795878301,
+      "zone": "Costa Oscura"
+    },
+    {
+      "class": "SHAMAN",
+      "level": 59,
+      "name": "Cogollo",
+      "pvp": false,
+      "sub": "Cradle of Tranquility",
+      "ts": 1795877833,
+      "zone": "Mount Hyjal"
     }
   ],
   "archivo": []
