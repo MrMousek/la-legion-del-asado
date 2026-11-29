@@ -2,7 +2,7 @@
   "schema": 1,
   "sample": false,
   "guild": "La Legión del Asado",
-  "generated": 1795935935,
+  "generated": 1795960845,
   "generatedBy": "Señor Carbón",
   "month": "2026-11",
   "rankings": {
@@ -34,6 +34,11 @@
       },
       {
         "class": "WARRIOR",
+        "name": "Gaha",
+        "points": 28
+      },
+      {
+        "class": "WARRIOR",
         "name": "Inrarmir",
         "points": 26
       },
@@ -41,11 +46,6 @@
         "class": "HUNTER",
         "name": "Toby",
         "points": 25
-      },
-      {
-        "class": "WARRIOR",
-        "name": "Gaha",
-        "points": 23
       },
       {
         "class": "HUNTER",
@@ -60,7 +60,7 @@
       {
         "class": "DRUID",
         "name": "Galardriel",
-        "points": 19
+        "points": 20
       },
       {
         "class": "ROGUE",
@@ -68,9 +68,14 @@
         "points": 18
       },
       {
+        "class": "WARLOCK",
+        "name": "Nasferath",
+        "points": 17
+      },
+      {
         "class": "SHAMAN",
         "name": "Lapa",
-        "points": 15
+        "points": 16
       },
       {
         "class": "WARRIOR",
@@ -94,17 +99,12 @@
       },
       {
         "class": "WARLOCK",
-        "name": "Nasferath",
+        "name": "Mate",
         "points": 13
       },
       {
         "class": "DRUID",
         "name": "Chucho",
-        "points": 12
-      },
-      {
-        "class": "HUNTER",
-        "name": "Jos",
         "points": 12
       }
     ],
@@ -141,6 +141,12 @@
       },
       {
         "class": "WARRIOR",
+        "name": "Gaha",
+        "points": 28,
+        "rank": "Carbonero"
+      },
+      {
+        "class": "WARRIOR",
         "name": "Inrarmir",
         "points": 26,
         "rank": "Carbonero"
@@ -149,12 +155,6 @@
         "class": "HUNTER",
         "name": "Toby",
         "points": 25,
-        "rank": "Carbonero"
-      },
-      {
-        "class": "WARRIOR",
-        "name": "Gaha",
-        "points": 23,
         "rank": "Carbonero"
       },
       {
@@ -172,8 +172,8 @@
       {
         "class": "DRUID",
         "name": "Galardriel",
-        "points": 19,
-        "rank": "Pinche"
+        "points": 20,
+        "rank": "Carbonero"
       },
       {
         "class": "ROGUE",
@@ -182,9 +182,15 @@
         "rank": "Pinche"
       },
       {
+        "class": "WARLOCK",
+        "name": "Nasferath",
+        "points": 17,
+        "rank": "Pinche"
+      },
+      {
         "class": "SHAMAN",
         "name": "Lapa",
-        "points": 15,
+        "points": 16,
         "rank": "Pinche"
       },
       {
@@ -213,7 +219,7 @@
       },
       {
         "class": "WARLOCK",
-        "name": "Nasferath",
+        "name": "Mate",
         "points": 13,
         "rank": "Pinche"
       },
@@ -222,15 +228,14 @@
         "name": "Chucho",
         "points": 12,
         "rank": "Pinche"
-      },
-      {
-        "class": "HUNTER",
-        "name": "Jos",
-        "points": 12,
-        "rank": "Pinche"
       }
     ],
     "pollo": [
+      {
+        "class": "PRIEST",
+        "deaths": 189,
+        "name": "Gordo"
+      },
       {
         "class": "WARLOCK",
         "deaths": 187,
@@ -247,11 +252,6 @@
         "name": "Kyori"
       },
       {
-        "class": "PRIEST",
-        "deaths": 176,
-        "name": "Gordo"
-      },
-      {
         "class": "HUNTER",
         "deaths": 176,
         "name": "Hungry"
@@ -263,13 +263,13 @@
       },
       {
         "class": "ROGUE",
-        "deaths": 145,
-        "name": "Facu"
+        "deaths": 148,
+        "name": "Shimone"
       },
       {
         "class": "ROGUE",
-        "deaths": 144,
-        "name": "Shimone"
+        "deaths": 145,
+        "name": "Facu"
       },
       {
         "class": "ROGUE",
@@ -307,14 +307,14 @@
         "name": "Arcyonarth"
       },
       {
+        "class": "WARRIOR",
+        "deaths": 111,
+        "name": "Hrafna"
+      },
+      {
         "class": "ROGUE",
         "deaths": 110,
         "name": "Azul"
-      },
-      {
-        "class": "WARRIOR",
-        "deaths": 108,
-        "name": "Hrafna"
       },
       {
         "class": "SHAMAN",
@@ -327,9 +327,9 @@
         "name": "Lapa"
       },
       {
-        "class": "",
-        "deaths": 94,
-        "name": "Elto"
+        "class": "WARRIOR",
+        "deaths": 97,
+        "name": "Mouse"
       }
     ],
     "carnicero": [
@@ -370,7 +370,7 @@
       },
       {
         "class": "WARRIOR",
-        "kills": 182,
+        "kills": 186,
         "name": "Mouse"
       },
       {
@@ -385,13 +385,18 @@
       },
       {
         "class": "DRUID",
-        "kills": 122,
+        "kills": 127,
         "name": "Galardriel"
       },
       {
         "class": "PALADIN",
         "kills": 116,
         "name": "Evur"
+      },
+      {
+        "class": "ROGUE",
+        "kills": 116,
+        "name": "Shimone"
       },
       {
         "class": "WARRIOR",
@@ -402,11 +407,6 @@
         "class": "HUNTER",
         "kills": 113,
         "name": "Sin"
-      },
-      {
-        "class": "ROGUE",
-        "kills": 112,
-        "name": "Shimone"
       },
       {
         "class": "WARRIOR",
@@ -540,6 +540,13 @@
       {
         "class": "WARRIOR",
         "count": 11,
+        "month": 28,
+        "name": "Gaha",
+        "points": 28
+      },
+      {
+        "class": "WARRIOR",
+        "count": 11,
         "month": 26,
         "name": "Inrarmir",
         "points": 26
@@ -550,13 +557,6 @@
         "month": 21,
         "name": "Geralt",
         "points": 21
-      },
-      {
-        "class": "WARRIOR",
-        "count": 10,
-        "month": 23,
-        "name": "Gaha",
-        "points": 23
       },
       {
         "class": "ROGUE",
@@ -587,6 +587,13 @@
         "points": 13
       },
       {
+        "class": "WARLOCK",
+        "count": 8,
+        "month": 13,
+        "name": "Mate",
+        "points": 13
+      },
+      {
         "class": "MAGE",
         "count": 7,
         "month": 13,
@@ -595,17 +602,24 @@
       },
       {
         "class": "WARLOCK",
-        "count": 7,
-        "month": 10,
-        "name": "Mate",
-        "points": 10
+        "count": 6,
+        "month": 17,
+        "name": "Nasferath",
+        "points": 17
       },
       {
         "class": "SHAMAN",
-        "count": 5,
-        "month": 15,
+        "count": 6,
+        "month": 16,
         "name": "Lapa",
-        "points": 15
+        "points": 16
+      },
+      {
+        "class": "DRUID",
+        "count": 6,
+        "month": 10,
+        "name": "Galardriel",
+        "points": 10
       },
       {
         "class": "WARRIOR",
@@ -615,18 +629,18 @@
         "points": 11
       },
       {
-        "class": "DRUID",
+        "class": "PALADIN",
         "count": 5,
-        "month": 9,
-        "name": "Galardriel",
-        "points": 9
+        "month": 11,
+        "name": "Sir",
+        "points": 11
       },
       {
-        "class": "WARLOCK",
-        "count": 4,
-        "month": 13,
-        "name": "Nasferath",
-        "points": 13
+        "class": "HUNTER",
+        "count": 5,
+        "month": 8,
+        "name": "Donito",
+        "points": 8
       },
       {
         "class": "SHAMAN",
@@ -643,20 +657,6 @@
         "points": 6
       },
       {
-        "class": "PALADIN",
-        "count": 4,
-        "month": 6,
-        "name": "Sir",
-        "points": 6
-      },
-      {
-        "class": "HUNTER",
-        "count": 4,
-        "month": 5,
-        "name": "Donito",
-        "points": 5
-      },
-      {
         "class": "ROGUE",
         "count": 3,
         "month": 8,
@@ -664,17 +664,17 @@
         "points": 8
       },
       {
+        "class": "WARRIOR",
+        "count": 3,
+        "month": 5,
+        "name": "Hrafna",
+        "points": 5
+      },
+      {
         "class": "PALADIN",
         "count": 3,
         "month": 4,
         "name": "Alucard",
-        "points": 4
-      },
-      {
-        "class": "WARLOCK",
-        "count": 3,
-        "month": 4,
-        "name": "Arcyonarth",
         "points": 4
       }
     ]
@@ -719,139 +719,139 @@
   ],
   "ultimasMuertes": [
     {
-      "class": "WARRIOR",
-      "level": 51,
-      "name": "Gaha",
+      "class": "SHAMAN",
+      "level": 58,
+      "name": "Lapa",
+      "pvp": false,
+      "sub": "Tainted Foothills",
+      "ts": 1795960232,
+      "zone": "Mount Hyjal"
+    },
+    {
+      "class": "SHAMAN",
+      "level": 58,
+      "name": "Lapa",
+      "pvp": false,
+      "sub": "Tainted Foothills",
+      "ts": 1795960069,
+      "zone": "Mount Hyjal"
+    },
+    {
+      "class": "WARLOCK",
+      "level": 49,
+      "name": "Nasferath",
+      "pvp": false,
+      "sub": "Alcaz Prison",
+      "ts": 1795960040,
+      "zone": "Alcaz Prison"
+    },
+    {
+      "class": "SHAMAN",
+      "level": 58,
+      "name": "Lapa",
+      "pvp": false,
+      "sub": "Tainted Foothills",
+      "ts": 1795959388,
+      "zone": "Mount Hyjal"
+    },
+    {
+      "class": "SHAMAN",
+      "level": 18,
+      "name": "Chozen",
       "pvp": false,
       "sub": "",
-      "ts": 1795931190,
-      "zone": "Vega de Tuercespina"
+      "ts": 1795958822,
+      "zone": ""
     },
     {
-      "class": "WARRIOR",
-      "level": 38,
-      "name": "Mouse",
+      "class": "WARLOCK",
+      "level": 49,
+      "name": "Nasferath",
       "pvp": false,
-      "sub": "",
-      "ts": 1795931146,
-      "zone": "Vega de Tuercespina"
+      "sub": "Alcaz Prison",
+      "ts": 1795958762,
+      "zone": "Alcaz Prison"
     },
     {
-      "class": "ROGUE",
-      "level": 31,
-      "name": "Shimone",
+      "class": "WARLOCK",
+      "level": 49,
+      "name": "Nasferath",
       "pvp": false,
-      "sub": "La Costa Salvaje",
-      "ts": 1795931018,
-      "zone": "Vega de Tuercespina"
+      "sub": "Alcaz Prison",
+      "ts": 1795958319,
+      "zone": "Alcaz Prison"
     },
     {
-      "class": "MAGE",
+      "class": "PRIEST",
+      "level": 23,
+      "name": "Kuroh",
+      "pvp": false,
+      "sub": "Pantano del Canal Negro",
+      "ts": 1795956424,
+      "zone": "Los Humedales"
+    },
+    {
+      "class": "PRIEST",
       "level": 34,
-      "name": "Althaeon",
+      "name": "Elprofesor",
       "pvp": false,
-      "sub": "",
-      "ts": 1795930837,
-      "zone": "Vega de Tuercespina"
-    },
-    {
-      "class": "ROGUE",
-      "level": 31,
-      "name": "Shimone",
-      "pvp": false,
-      "sub": "",
-      "ts": 1795930793,
-      "zone": "Vega de Tuercespina"
-    },
-    {
-      "class": "WARRIOR",
-      "level": 38,
-      "name": "Mouse",
-      "pvp": false,
-      "sub": "",
-      "ts": 1795930789,
-      "zone": "Vega de Tuercespina"
-    },
-    {
-      "class": "ROGUE",
-      "level": 31,
-      "name": "Shimone",
-      "pvp": false,
-      "sub": "",
-      "ts": 1795930732,
-      "zone": "Vega de Tuercespina"
+      "sub": "Mirage Raceway",
+      "ts": 1795955092,
+      "zone": "Thousand Needles"
     },
     {
       "class": "PRIEST",
-      "level": 23,
-      "name": "Kuroh",
+      "level": 34,
+      "name": "Elprofesor",
       "pvp": false,
-      "sub": "",
-      "ts": 1795930241,
-      "zone": "Vega de Tuercespina"
-    },
-    {
-      "class": "WARRIOR",
-      "level": 38,
-      "name": "Hrafna",
-      "pvp": false,
-      "sub": "",
-      "ts": 1795930235,
-      "zone": "Claros de Tirisfal"
-    },
-    {
-      "class": "WARRIOR",
-      "level": 51,
-      "name": "Gaha",
-      "pvp": false,
-      "sub": "",
-      "ts": 1795930180,
-      "zone": "Vega de Tuercespina"
-    },
-    {
-      "class": "ROGUE",
-      "level": 31,
-      "name": "Shimone",
-      "pvp": false,
-      "sub": "",
-      "ts": 1795930151,
-      "zone": "Vega de Tuercespina"
-    },
-    {
-      "class": "WARRIOR",
-      "level": 38,
-      "name": "Hrafna",
-      "pvp": false,
-      "sub": "Bancal del Reposo",
-      "ts": 1795930018,
-      "zone": "Claros de Tirisfal"
-    },
-    {
-      "class": "WARRIOR",
-      "level": 38,
-      "name": "Hrafna",
-      "pvp": false,
-      "sub": "El Gran Vestíbulo",
-      "ts": 1795929913,
-      "zone": "Claros de Tirisfal"
+      "sub": "The Shimmering Flats",
+      "ts": 1795952696,
+      "zone": "Thousand Needles"
     },
     {
       "class": "PRIEST",
-      "level": 23,
-      "name": "Kuroh",
+      "level": 34,
+      "name": "Elprofesor",
       "pvp": false,
-      "sub": "",
-      "ts": 1795929800,
-      "zone": "Vega de Tuercespina"
+      "sub": "Freewind Post",
+      "ts": 1795952081,
+      "zone": "Thousand Needles"
     },
     {
-      "class": "ROGUE",
-      "level": 48,
-      "name": "Facu",
+      "class": "PRIEST",
+      "level": 34,
+      "name": "Elprofesor",
       "pvp": false,
-      "sub": "Uldaman",
-      "ts": 1795929563,
-      "zone": "Tierras Inhóspitas"
+      "sub": "",
+      "ts": 1795951644,
+      "zone": "Thousand Needles"
+    },
+    {
+      "class": "WARLOCK",
+      "level": 34,
+      "name": "Mate",
+      "pvp": false,
+      "sub": "Gnomeregan",
+      "ts": 1795950001,
+      "zone": "Gnomeregan"
+    },
+    {
+      "class": "WARLOCK",
+      "level": 34,
+      "name": "Mate",
+      "pvp": false,
+      "sub": "Gnomeregan",
+      "ts": 1795949370,
+      "zone": "Gnomeregan"
+    },
+    {
+      "class": "WARLOCK",
+      "level": 34,
+      "name": "Mate",
+      "pvp": false,
+      "sub": "Tumba de Barbaférrea",
+      "ts": 1795947012,
+      "zone": "Los Humedales"
     }
   ],
   "archivo": []
