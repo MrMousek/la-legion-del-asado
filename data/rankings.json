@@ -2,8 +2,8 @@
   "schema": 1,
   "sample": false,
   "guild": "La Legión del Asado",
-  "generated": 1795914335,
-  "generatedBy": "Señor Carbón",
+  "generated": 1795931219,
+  "generatedBy": "「GM」Mouse",
   "month": "2026-11",
   "rankings": {
     "asador": [
@@ -15,7 +15,7 @@
       {
         "class": "ROGUE",
         "name": "Facu",
-        "points": 115
+        "points": 118
       },
       {
         "class": "",
@@ -23,7 +23,7 @@
         "points": 60
       },
       {
-        "class": "WARRIOR",
+        "class": "PALADIN",
         "name": "Pefeeto",
         "points": 56
       },
@@ -33,9 +33,19 @@
         "points": 50
       },
       {
+        "class": "WARRIOR",
+        "name": "Inrarmir",
+        "points": 26
+      },
+      {
         "class": "HUNTER",
         "name": "Toby",
         "points": 25
+      },
+      {
+        "class": "WARRIOR",
+        "name": "Gaha",
+        "points": 23
       },
       {
         "class": "HUNTER",
@@ -44,7 +54,12 @@
       },
       {
         "class": "WARRIOR",
-        "name": "Gaha",
+        "name": "Mouse",
+        "points": 21
+      },
+      {
+        "class": "DRUID",
+        "name": "Galardriel",
         "points": 19
       },
       {
@@ -53,14 +68,29 @@
         "points": 18
       },
       {
-        "class": "WARRIOR",
-        "name": "Inrarmir",
+        "class": "SHAMAN",
+        "name": "Lapa",
         "points": 15
+      },
+      {
+        "class": "WARRIOR",
+        "name": "Gerardo",
+        "points": 14
       },
       {
         "class": "PRIEST",
         "name": "Sor",
         "points": 14
+      },
+      {
+        "class": "MAGE",
+        "name": "Althaeon",
+        "points": 13
+      },
+      {
+        "class": "PRIEST",
+        "name": "Kuroh",
+        "points": 13
       },
       {
         "class": "WARLOCK",
@@ -70,42 +100,12 @@
       {
         "class": "DRUID",
         "name": "Chucho",
-        "points": 11
-      },
-      {
-        "class": "DRUID",
-        "name": "Galardriel",
-        "points": 11
+        "points": 12
       },
       {
         "class": "HUNTER",
         "name": "Jos",
-        "points": 10
-      },
-      {
-        "class": "WARRIOR",
-        "name": "Mouse",
-        "points": 10
-      },
-      {
-        "class": "SHAMAN",
-        "name": "Viejo",
-        "points": 5
-      },
-      {
-        "class": "HUNTER",
-        "name": "Dennis",
-        "points": 3
-      },
-      {
-        "class": "DRUID",
-        "name": "Sospollo",
-        "points": 3
-      },
-      {
-        "class": "WARRIOR",
-        "name": "Bartholomew",
-        "points": 2
+        "points": 12
       }
     ],
     "rangos": [
@@ -118,7 +118,7 @@
       {
         "class": "ROGUE",
         "name": "Facu",
-        "points": 115,
+        "points": 118,
         "rank": "Parrillero"
       },
       {
@@ -128,7 +128,7 @@
         "rank": "Parrillero"
       },
       {
-        "class": "WARRIOR",
+        "class": "PALADIN",
         "name": "Pefeeto",
         "points": 56,
         "rank": "Carbonero"
@@ -140,9 +140,21 @@
         "rank": "Carbonero"
       },
       {
+        "class": "WARRIOR",
+        "name": "Inrarmir",
+        "points": 26,
+        "rank": "Carbonero"
+      },
+      {
         "class": "HUNTER",
         "name": "Toby",
         "points": 25,
+        "rank": "Carbonero"
+      },
+      {
+        "class": "WARRIOR",
+        "name": "Gaha",
+        "points": 23,
         "rank": "Carbonero"
       },
       {
@@ -153,7 +165,13 @@
       },
       {
         "class": "WARRIOR",
-        "name": "Gaha",
+        "name": "Mouse",
+        "points": 21,
+        "rank": "Carbonero"
+      },
+      {
+        "class": "DRUID",
+        "name": "Galardriel",
         "points": 19,
         "rank": "Pinche"
       },
@@ -164,15 +182,33 @@
         "rank": "Pinche"
       },
       {
-        "class": "WARRIOR",
-        "name": "Inrarmir",
+        "class": "SHAMAN",
+        "name": "Lapa",
         "points": 15,
+        "rank": "Pinche"
+      },
+      {
+        "class": "WARRIOR",
+        "name": "Gerardo",
+        "points": 14,
         "rank": "Pinche"
       },
       {
         "class": "PRIEST",
         "name": "Sor",
         "points": 14,
+        "rank": "Pinche"
+      },
+      {
+        "class": "MAGE",
+        "name": "Althaeon",
+        "points": 13,
+        "rank": "Pinche"
+      },
+      {
+        "class": "PRIEST",
+        "name": "Kuroh",
+        "points": 13,
         "rank": "Pinche"
       },
       {
@@ -184,49 +220,13 @@
       {
         "class": "DRUID",
         "name": "Chucho",
-        "points": 11,
-        "rank": "Pinche"
-      },
-      {
-        "class": "DRUID",
-        "name": "Galardriel",
-        "points": 11,
+        "points": 12,
         "rank": "Pinche"
       },
       {
         "class": "HUNTER",
         "name": "Jos",
-        "points": 10,
-        "rank": "Pinche"
-      },
-      {
-        "class": "WARRIOR",
-        "name": "Mouse",
-        "points": 10,
-        "rank": "Pinche"
-      },
-      {
-        "class": "SHAMAN",
-        "name": "Viejo",
-        "points": 5,
-        "rank": "Pinche"
-      },
-      {
-        "class": "HUNTER",
-        "name": "Dennis",
-        "points": 3,
-        "rank": "Pinche"
-      },
-      {
-        "class": "DRUID",
-        "name": "Sospollo",
-        "points": 3,
-        "rank": "Pinche"
-      },
-      {
-        "class": "WARRIOR",
-        "name": "Bartholomew",
-        "points": 2,
+        "points": 12,
         "rank": "Pinche"
       }
     ],
@@ -235,6 +235,16 @@
         "class": "WARLOCK",
         "deaths": 187,
         "name": "Ladry"
+      },
+      {
+        "class": "WARRIOR",
+        "deaths": 180,
+        "name": "Inrarmir"
+      },
+      {
+        "class": "DRUID",
+        "deaths": 179,
+        "name": "Kyori"
       },
       {
         "class": "PRIEST",
@@ -247,19 +257,19 @@
         "name": "Hungry"
       },
       {
-        "class": "WARRIOR",
-        "deaths": 173,
-        "name": "Inrarmir"
-      },
-      {
-        "class": "DRUID",
-        "deaths": 162,
-        "name": "Kyori"
-      },
-      {
         "class": "DRUID",
         "deaths": 155,
         "name": "Lizi"
+      },
+      {
+        "class": "ROGUE",
+        "deaths": 145,
+        "name": "Facu"
+      },
+      {
+        "class": "ROGUE",
+        "deaths": 144,
+        "name": "Shimone"
       },
       {
         "class": "ROGUE",
@@ -267,19 +277,9 @@
         "name": "El"
       },
       {
-        "class": "ROGUE",
-        "deaths": 134,
-        "name": "Facu"
-      },
-      {
         "class": "HUNTER",
         "deaths": 130,
         "name": "Morthe"
-      },
-      {
-        "class": "ROGUE",
-        "deaths": 130,
-        "name": "Shimone"
       },
       {
         "class": "ROGUE",
@@ -293,7 +293,7 @@
       },
       {
         "class": "MAGE",
-        "deaths": 116,
+        "deaths": 118,
         "name": "Mateo"
       },
       {
@@ -302,9 +302,19 @@
         "name": "Che"
       },
       {
+        "class": "WARLOCK",
+        "deaths": 112,
+        "name": "Arcyonarth"
+      },
+      {
         "class": "ROGUE",
         "deaths": 110,
         "name": "Azul"
+      },
+      {
+        "class": "WARRIOR",
+        "deaths": 108,
+        "name": "Hrafna"
       },
       {
         "class": "SHAMAN",
@@ -312,18 +322,8 @@
         "name": "Javierr"
       },
       {
-        "class": "WARLOCK",
-        "deaths": 103,
-        "name": "Arcyonarth"
-      },
-      {
-        "class": "WARRIOR",
-        "deaths": 102,
-        "name": "Hrafna"
-      },
-      {
         "class": "SHAMAN",
-        "deaths": 98,
+        "deaths": 103,
         "name": "Lapa"
       },
       {
@@ -334,8 +334,13 @@
     ],
     "carnicero": [
       {
+        "class": "DRUID",
+        "kills": 654,
+        "name": "Kyori"
+      },
+      {
         "class": "PALADIN",
-        "kills": 575,
+        "kills": 580,
         "name": "Kelvan"
       },
       {
@@ -345,18 +350,18 @@
       },
       {
         "class": "DRUID",
-        "kills": 500,
-        "name": "Kyori"
-      },
-      {
-        "class": "DRUID",
         "kills": 307,
         "name": "Lizi"
       },
       {
         "class": "SHAMAN",
-        "kills": 203,
+        "kills": 212,
         "name": "Lapa"
+      },
+      {
+        "class": "DRUID",
+        "kills": 202,
+        "name": "Chucho"
       },
       {
         "class": "PRIEST",
@@ -364,24 +369,24 @@
         "name": "Kusanaca"
       },
       {
-        "class": "DRUID",
-        "kills": 170,
-        "name": "Chucho"
-      },
-      {
         "class": "WARRIOR",
-        "kills": 158,
-        "name": "Inrarmir"
-      },
-      {
-        "class": "WARRIOR",
-        "kills": 158,
+        "kills": 182,
         "name": "Mouse"
+      },
+      {
+        "class": "WARRIOR",
+        "kills": 165,
+        "name": "Inrarmir"
       },
       {
         "class": "PALADIN",
         "kills": 158,
         "name": "Sir"
+      },
+      {
+        "class": "DRUID",
+        "kills": 122,
+        "name": "Galardriel"
       },
       {
         "class": "PALADIN",
@@ -399,14 +404,19 @@
         "name": "Sin"
       },
       {
+        "class": "ROGUE",
+        "kills": 112,
+        "name": "Shimone"
+      },
+      {
+        "class": "WARRIOR",
+        "kills": 105,
+        "name": "Hrafna"
+      },
+      {
         "class": "SHAMAN",
         "kills": 105,
         "name": "Tynchito"
-      },
-      {
-        "class": "DRUID",
-        "kills": 104,
-        "name": "Galardriel"
       },
       {
         "class": "PRIEST",
@@ -414,24 +424,14 @@
         "name": "Gordo"
       },
       {
-        "class": "WARRIOR",
-        "kills": 102,
-        "name": "Hrafna"
-      },
-      {
-        "class": "WARRIOR",
+        "class": "WARLOCK",
         "kills": 99,
-        "name": "Pefeeto"
+        "name": "Arcyonarth"
       },
       {
         "class": "ROGUE",
-        "kills": 98,
-        "name": "Shimone"
-      },
-      {
-        "class": "WARLOCK",
-        "kills": 97,
-        "name": "Arcyonarth"
+        "kills": 99,
+        "name": "La"
       }
     ],
     "niveles": [
@@ -447,13 +447,18 @@
       },
       {
         "class": "SHAMAN",
-        "level": 56,
+        "level": 58,
         "name": "Lapa"
       },
       {
         "class": "WARRIOR",
-        "level": 53,
+        "level": 54,
         "name": "Obywan"
+      },
+      {
+        "class": "WARRIOR",
+        "level": 51,
+        "name": "Gaha"
       },
       {
         "class": "PALADIN",
@@ -466,14 +471,14 @@
         "name": "El"
       },
       {
-        "class": "WARRIOR",
+        "class": "PRIEST",
         "level": 50,
-        "name": "Gaha"
+        "name": "Esel"
       },
       {
-        "class": "PRIEST",
+        "class": "PALADIN",
         "level": 49,
-        "name": "Esel"
+        "name": "Sir"
       },
       {
         "class": "PRIEST",
@@ -491,9 +496,14 @@
         "name": "Bob"
       },
       {
-        "class": "PALADIN",
+        "class": "ROGUE",
         "level": 48,
-        "name": "Sir"
+        "name": "Facu"
+      },
+      {
+        "class": "HUNTER",
+        "level": 48,
+        "name": "Jos"
       },
       {
         "class": "DRUID",
@@ -501,19 +511,19 @@
         "name": "Lizi"
       },
       {
-        "class": "HUNTER",
-        "level": 47,
-        "name": "Jos"
-      },
-      {
-        "class": "ROGUE",
-        "level": 47,
-        "name": "Facu"
-      },
-      {
         "class": "PRIEST",
         "level": 47,
         "name": "Fek"
+      },
+      {
+        "class": "PALADIN",
+        "level": 47,
+        "name": "Rar"
+      },
+      {
+        "class": "PRIEST",
+        "level": 46,
+        "name": "Armando"
       },
       {
         "class": "MAGE",
@@ -521,28 +531,32 @@
         "name": "Ram"
       },
       {
-        "class": "PALADIN",
-        "level": 46,
-        "name": "Rar"
-      },
-      {
         "class": "DRUID",
         "level": 45,
         "name": "Galardriel"
-      },
-      {
-        "class": "PRIEST",
-        "level": 45,
-        "name": "Armando"
       }
     ],
     "logros": [
+      {
+        "class": "WARRIOR",
+        "count": 11,
+        "month": 26,
+        "name": "Inrarmir",
+        "points": 26
+      },
       {
         "class": "HUNTER",
         "count": 11,
         "month": 21,
         "name": "Geralt",
         "points": 21
+      },
+      {
+        "class": "WARRIOR",
+        "count": 10,
+        "month": 23,
+        "name": "Gaha",
+        "points": 23
       },
       {
         "class": "ROGUE",
@@ -554,9 +568,9 @@
       {
         "class": "WARRIOR",
         "count": 8,
-        "month": 19,
-        "name": "Gaha",
-        "points": 19
+        "month": 14,
+        "name": "Gerardo",
+        "points": 14
       },
       {
         "class": "PRIEST",
@@ -566,11 +580,46 @@
         "points": 14
       },
       {
-        "class": "WARRIOR",
-        "count": 6,
+        "class": "PRIEST",
+        "count": 8,
+        "month": 13,
+        "name": "Kuroh",
+        "points": 13
+      },
+      {
+        "class": "MAGE",
+        "count": 7,
+        "month": 13,
+        "name": "Althaeon",
+        "points": 13
+      },
+      {
+        "class": "WARLOCK",
+        "count": 7,
+        "month": 10,
+        "name": "Mate",
+        "points": 10
+      },
+      {
+        "class": "SHAMAN",
+        "count": 5,
         "month": 15,
-        "name": "Inrarmir",
+        "name": "Lapa",
         "points": 15
+      },
+      {
+        "class": "WARRIOR",
+        "count": 5,
+        "month": 11,
+        "name": "Mouse",
+        "points": 11
+      },
+      {
+        "class": "DRUID",
+        "count": 5,
+        "month": 9,
+        "name": "Galardriel",
+        "points": 9
       },
       {
         "class": "WARLOCK",
@@ -580,102 +629,53 @@
         "points": 13
       },
       {
-        "class": "WARRIOR",
+        "class": "SHAMAN",
+        "count": 4,
+        "month": 8,
+        "name": "Rugo",
+        "points": 8
+      },
+      {
+        "class": "PALADIN",
         "count": 4,
         "month": 6,
         "name": "Pefeeto",
         "points": 6
       },
       {
+        "class": "PALADIN",
+        "count": 4,
+        "month": 6,
+        "name": "Sir",
+        "points": 6
+      },
+      {
         "class": "HUNTER",
-        "count": 3,
-        "month": 3,
-        "name": "Dennis",
-        "points": 3
-      },
-      {
-        "class": "DRUID",
-        "count": 3,
-        "month": 3,
-        "name": "Sospollo",
-        "points": 3
-      },
-      {
-        "class": "WARRIOR",
-        "count": 2,
-        "month": 2,
-        "name": "Bartholomew",
-        "points": 2
-      },
-      {
-        "class": "PALADIN",
-        "count": 2,
-        "month": 2,
-        "name": "Sherlo",
-        "points": 2
+        "count": 4,
+        "month": 5,
+        "name": "Donito",
+        "points": 5
       },
       {
         "class": "ROGUE",
-        "count": 1,
-        "month": 5,
+        "count": 3,
+        "month": 8,
         "name": "Facu",
-        "points": 5
-      },
-      {
-        "class": "SHAMAN",
-        "count": 1,
-        "month": 5,
-        "name": "Viejo",
-        "points": 5
+        "points": 8
       },
       {
         "class": "PALADIN",
-        "count": 1,
-        "month": 1,
+        "count": 3,
+        "month": 4,
         "name": "Alucard",
-        "points": 1
+        "points": 4
       },
       {
-        "class": "DRUID",
-        "count": 1,
-        "month": 1,
-        "name": "Beastzar",
-        "points": 1
-      },
-      {
-        "class": "DRUID",
-        "count": 1,
-        "month": 1,
-        "name": "Bubumki",
-        "points": 1
-      },
-      {
-        "class": "DRUID",
-        "count": 1,
-        "month": 1,
-        "name": "Chucho",
-        "points": 1
-      },
-      {
-        "class": "ROGUE",
-        "count": 1,
-        "month": 1,
-        "name": "El",
-        "points": 1
-      },
-      {
-        "class": "DRUID",
-        "count": 1,
-        "month": 1,
-        "name": "Galardriel",
-        "points": 1
-      },
-      {
-        "class": "WARRIOR",
-        "count": 1,
-        "month": 1,
-        "name": "Gerardo",
-        "points": 1
+        "class": "WARLOCK",
+        "count": 3,
+        "month": 4,
+        "name": "Arcyonarth",
+        "points": 4
       }
     ]
   },
@@ -720,138 +720,138 @@
   "ultimasMuertes": [
     {
       "class": "WARRIOR",
-      "level": 38,
-      "name": "Hrafna",
-      "pvp": false,
-      "sub": "Retirada Erizapúas",
-      "ts": 1795894206,
-      "zone": "Shen'dralas"
-    },
-    {
-      "class": "HUNTER",
-      "level": 39,
-      "name": "Dennis",
-      "pvp": false,
-      "sub": "Terrace of Repose",
-      "ts": 1795894175,
-      "zone": "Tirisfal Glades"
-    },
-    {
-      "class": "WARRIOR",
-      "level": 38,
-      "name": "Hrafna",
-      "pvp": false,
-      "sub": "Retirada Erizapúas",
-      "ts": 1795894086,
-      "zone": "Shen'dralas"
-    },
-    {
-      "class": "DRUID",
-      "level": 22,
-      "name": "Sr",
-      "pvp": false,
-      "sub": "Lago Falathim",
-      "ts": 1795893693,
-      "zone": "Vallefresno"
-    },
-    {
-      "class": "WARRIOR",
-      "level": 38,
-      "name": "Hrafna",
-      "pvp": false,
-      "sub": "Retirada Erizapúas",
-      "ts": 1795893629,
-      "zone": "Shen'dralas"
-    },
-    {
-      "class": "WARRIOR",
-      "level": 38,
-      "name": "Hrafna",
-      "pvp": false,
-      "sub": "Valle de los Huesos",
-      "ts": 1795893476,
-      "zone": "Shen'dralas"
-    },
-    {
-      "class": "DRUID",
-      "level": 22,
-      "name": "Sr",
+      "level": 51,
+      "name": "Gaha",
       "pvp": false,
       "sub": "",
-      "ts": 1795893343,
-      "zone": "Vallefresno"
+      "ts": 1795931190,
+      "zone": "Vega de Tuercespina"
     },
     {
-      "class": "PALADIN",
-      "level": 39,
-      "name": "Tokear",
+      "class": "WARRIOR",
+      "level": 38,
+      "name": "Mouse",
       "pvp": false,
-      "sub": "Poblado Kolkar",
-      "ts": 1795893063,
-      "zone": "Desolace"
+      "sub": "",
+      "ts": 1795931146,
+      "zone": "Vega de Tuercespina"
+    },
+    {
+      "class": "ROGUE",
+      "level": 31,
+      "name": "Shimone",
+      "pvp": false,
+      "sub": "La Costa Salvaje",
+      "ts": 1795931018,
+      "zone": "Vega de Tuercespina"
     },
     {
       "class": "MAGE",
-      "level": 33,
-      "name": "Mateo",
+      "level": 34,
+      "name": "Althaeon",
       "pvp": false,
-      "sub": "Los Bajos Fondos",
-      "ts": 1795892847,
-      "zone": "Ciudad de Dalaran"
+      "sub": "",
+      "ts": 1795930837,
+      "zone": "Vega de Tuercespina"
     },
     {
-      "class": "PALADIN",
-      "level": 39,
-      "name": "Tokear",
+      "class": "ROGUE",
+      "level": 31,
+      "name": "Shimone",
       "pvp": false,
-      "sub": "Poblado Kolkar",
-      "ts": 1795892838,
-      "zone": "Desolace"
+      "sub": "",
+      "ts": 1795930793,
+      "zone": "Vega de Tuercespina"
+    },
+    {
+      "class": "WARRIOR",
+      "level": 38,
+      "name": "Mouse",
+      "pvp": false,
+      "sub": "",
+      "ts": 1795930789,
+      "zone": "Vega de Tuercespina"
+    },
+    {
+      "class": "ROGUE",
+      "level": 31,
+      "name": "Shimone",
+      "pvp": false,
+      "sub": "",
+      "ts": 1795930732,
+      "zone": "Vega de Tuercespina"
     },
     {
       "class": "PRIEST",
-      "level": 33,
-      "name": "Elprofesor",
-      "pvp": false,
-      "sub": "The Underbelly",
-      "ts": 1795892835,
-      "zone": "City of Dalaran"
-    },
-    {
-      "class": "PALADIN",
-      "level": 43,
-      "name": "Sherlo",
+      "level": 23,
+      "name": "Kuroh",
       "pvp": false,
       "sub": "",
-      "ts": 1795892065,
-      "zone": "Claros del Río"
+      "ts": 1795930241,
+      "zone": "Vega de Tuercespina"
     },
     {
       "class": "WARRIOR",
-      "level": 49,
+      "level": 38,
+      "name": "Hrafna",
+      "pvp": false,
+      "sub": "",
+      "ts": 1795930235,
+      "zone": "Claros de Tirisfal"
+    },
+    {
+      "class": "WARRIOR",
+      "level": 51,
       "name": "Gaha",
       "pvp": false,
-      "sub": "La Caldera",
-      "ts": 1795891998,
-      "zone": "La Garganta de Fuego"
+      "sub": "",
+      "ts": 1795930180,
+      "zone": "Vega de Tuercespina"
     },
     {
-      "class": "HUNTER",
+      "class": "ROGUE",
+      "level": 31,
+      "name": "Shimone",
+      "pvp": false,
+      "sub": "",
+      "ts": 1795930151,
+      "zone": "Vega de Tuercespina"
+    },
+    {
+      "class": "WARRIOR",
       "level": 38,
-      "name": "Dennis",
+      "name": "Hrafna",
       "pvp": false,
-      "sub": "Athenaeum",
-      "ts": 1795891982,
-      "zone": "Scarlet Monastery"
+      "sub": "Bancal del Reposo",
+      "ts": 1795930018,
+      "zone": "Claros de Tirisfal"
     },
     {
-      "class": "MAGE",
-      "level": 33,
-      "name": "Mateo",
+      "class": "WARRIOR",
+      "level": 38,
+      "name": "Hrafna",
       "pvp": false,
-      "sub": "Plaza del Presagio",
-      "ts": 1795891927,
-      "zone": "Ciudad de Dalaran"
+      "sub": "El Gran Vestíbulo",
+      "ts": 1795929913,
+      "zone": "Claros de Tirisfal"
+    },
+    {
+      "class": "PRIEST",
+      "level": 23,
+      "name": "Kuroh",
+      "pvp": false,
+      "sub": "",
+      "ts": 1795929800,
+      "zone": "Vega de Tuercespina"
+    },
+    {
+      "class": "ROGUE",
+      "level": 48,
+      "name": "Facu",
+      "pvp": false,
+      "sub": "Uldaman",
+      "ts": 1795929563,
+      "zone": "Tierras Inhóspitas"
     }
   ],
   "archivo": []
