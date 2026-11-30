@@ -2,7 +2,7 @@
   "schema": 1,
   "sample": false,
   "guild": "La Legión del Asado",
-  "generated": 1796011589,
+  "generated": 1796020129,
   "generatedBy": "「GM」Mouse",
   "month": "2026-11",
   "rankings": {
@@ -35,7 +35,7 @@
       {
         "class": "WARRIOR",
         "name": "Gaha",
-        "points": 33
+        "points": 35
       },
       {
         "class": "MAGE",
@@ -63,6 +63,11 @@
         "points": 24
       },
       {
+        "class": "SHAMAN",
+        "name": "Tynchito",
+        "points": 23
+      },
+      {
         "class": "",
         "name": "Mate",
         "points": 22
@@ -80,11 +85,6 @@
       {
         "class": "DRUID",
         "name": "Galardriel",
-        "points": 20
-      },
-      {
-        "class": "SHAMAN",
-        "name": "Tynchito",
         "points": 20
       },
       {
@@ -142,7 +142,7 @@
       {
         "class": "WARRIOR",
         "name": "Gaha",
-        "points": 33,
+        "points": 35,
         "rank": "Carbonero"
       },
       {
@@ -176,6 +176,12 @@
         "rank": "Carbonero"
       },
       {
+        "class": "SHAMAN",
+        "name": "Tynchito",
+        "points": 23,
+        "rank": "Carbonero"
+      },
+      {
         "class": "",
         "name": "Mate",
         "points": 22,
@@ -196,12 +202,6 @@
       {
         "class": "DRUID",
         "name": "Galardriel",
-        "points": 20,
-        "rank": "Carbonero"
-      },
-      {
-        "class": "SHAMAN",
-        "name": "Tynchito",
         "points": 20,
         "rank": "Carbonero"
       },
@@ -233,8 +233,13 @@
     "pollo": [
       {
         "class": "PRIEST",
-        "deaths": 193,
+        "deaths": 202,
         "name": "Gordo"
+      },
+      {
+        "class": "HUNTER",
+        "deaths": 193,
+        "name": "Hungry"
       },
       {
         "class": "WARLOCK",
@@ -242,24 +247,29 @@
         "name": "Ladry"
       },
       {
+        "class": "DRUID",
+        "deaths": 184,
+        "name": "Kyori"
+      },
+      {
         "class": "WARRIOR",
         "deaths": 180,
         "name": "Inrarmir"
       },
       {
-        "class": "DRUID",
-        "deaths": 179,
-        "name": "Kyori"
-      },
-      {
-        "class": "HUNTER",
-        "deaths": 176,
-        "name": "Hungry"
+        "class": "MAGE",
+        "deaths": 157,
+        "name": "Mateo"
       },
       {
         "class": "DRUID",
         "deaths": 155,
         "name": "Lizi"
+      },
+      {
+        "class": "MAGE",
+        "deaths": 148,
+        "name": "Luckerr"
       },
       {
         "class": "ROGUE",
@@ -277,11 +287,6 @@
         "name": "La"
       },
       {
-        "class": "MAGE",
-        "deaths": 142,
-        "name": "Luckerr"
-      },
-      {
         "class": "ROGUE",
         "deaths": 137,
         "name": "El"
@@ -290,11 +295,6 @@
         "class": "HUNTER",
         "deaths": 130,
         "name": "Morthe"
-      },
-      {
-        "class": "MAGE",
-        "deaths": 118,
-        "name": "Mateo"
       },
       {
         "class": "SHAMAN",
@@ -335,7 +335,7 @@
     "carnicero": [
       {
         "class": "DRUID",
-        "kills": 654,
+        "kills": 675,
         "name": "Kyori"
       },
       {
@@ -370,7 +370,7 @@
       },
       {
         "class": "WARRIOR",
-        "kills": 186,
+        "kills": 187,
         "name": "Mouse"
       },
       {
@@ -382,6 +382,11 @@
         "class": "PALADIN",
         "kills": 158,
         "name": "Sir"
+      },
+      {
+        "class": "SHAMAN",
+        "kills": 148,
+        "name": "Tynchito"
       },
       {
         "class": "DRUID",
@@ -409,19 +414,14 @@
         "name": "Sin"
       },
       {
+        "class": "PRIEST",
+        "kills": 105,
+        "name": "Gordo"
+      },
+      {
         "class": "WARRIOR",
         "kills": 105,
         "name": "Hrafna"
-      },
-      {
-        "class": "SHAMAN",
-        "kills": 105,
-        "name": "Tynchito"
-      },
-      {
-        "class": "PRIEST",
-        "kills": 102,
-        "name": "Gordo"
       },
       {
         "class": "SHAMAN",
@@ -491,14 +491,14 @@
         "name": "Nasferath"
       },
       {
-        "class": "ROGUE",
-        "level": 49,
-        "name": "Facu"
-      },
-      {
         "class": "HUNTER",
         "level": 49,
         "name": "Jos"
+      },
+      {
+        "class": "ROGUE",
+        "level": 49,
+        "name": "Facu"
       },
       {
         "class": "SHAMAN",
@@ -516,6 +516,11 @@
         "name": "Lizi"
       },
       {
+        "class": "DRUID",
+        "level": 47,
+        "name": "Galardriel"
+      },
+      {
         "class": "PRIEST",
         "level": 47,
         "name": "Armando"
@@ -529,14 +534,16 @@
         "class": "MAGE",
         "level": 47,
         "name": "Ram"
-      },
-      {
-        "class": "DRUID",
-        "level": 46,
-        "name": "Galardriel"
       }
     ],
     "logros": [
+      {
+        "class": "WARRIOR",
+        "count": 14,
+        "month": 35,
+        "name": "Gaha",
+        "points": 35
+      },
       {
         "class": "MAGE",
         "count": 14,
@@ -546,17 +553,17 @@
       },
       {
         "class": "WARRIOR",
-        "count": 13,
-        "month": 33,
-        "name": "Gaha",
-        "points": 33
-      },
-      {
-        "class": "WARRIOR",
         "count": 11,
         "month": 26,
         "name": "Inrarmir",
         "points": 26
+      },
+      {
+        "class": "SHAMAN",
+        "count": 11,
+        "month": 23,
+        "name": "Tynchito",
+        "points": 23
       },
       {
         "class": "",
@@ -571,13 +578,6 @@
         "month": 21,
         "name": "Geralt",
         "points": 21
-      },
-      {
-        "class": "SHAMAN",
-        "count": 10,
-        "month": 20,
-        "name": "Tynchito",
-        "points": 20
       },
       {
         "class": "ROGUE",
@@ -725,94 +725,112 @@
   ],
   "ultimasMuertes": [
     {
-      "class": "PRIEST",
-      "level": 41,
-      "name": "Light",
+      "class": "WARRIOR",
+      "level": 52,
+      "name": "Gaha",
       "pvp": false,
-      "sub": "The Drowned Reef",
-      "ts": 1796011535,
-      "zone": "Arathi Highlands"
+      "sub": "Prisión de Alcaz",
+      "ts": 1796020042,
+      "zone": "Prisión de Alcaz"
     },
     {
-      "class": "SHAMAN",
-      "level": 32,
-      "name": "Javierr",
-      "pvp": false,
-      "sub": "La Franja Verde",
-      "ts": 1796011193,
-      "zone": "Los Humedales"
-    },
-    {
-      "class": "SHAMAN",
-      "level": 32,
-      "name": "Javierr",
+      "class": "DRUID",
+      "level": 46,
+      "name": "Galardriel",
       "pvp": false,
       "sub": "",
-      "ts": 1796010963,
-      "zone": "Los Humedales"
+      "ts": 1796018950,
+      "zone": "Tierras del Interior"
     },
     {
-      "class": "SHAMAN",
-      "level": 32,
-      "name": "Javierr",
+      "class": "DRUID",
+      "level": 38,
+      "name": "Kyori",
       "pvp": false,
-      "sub": "",
-      "ts": 1796010753,
-      "zone": "Los Humedales"
+      "sub": "Liza",
+      "ts": 1796018524,
+      "zone": "Vega de Tuercespina"
     },
     {
-      "class": "HUNTER",
-      "level": 40,
-      "name": "Hungry",
+      "class": "DRUID",
+      "level": 38,
+      "name": "Kyori",
       "pvp": false,
-      "sub": "Valle de los Colmillos",
-      "ts": 1796010561,
-      "zone": "Tierras Inhóspitas"
-    },
-    {
-      "class": "SHAMAN",
-      "level": 60,
-      "name": "Lapa",
-      "pvp": true,
-      "sub": "",
-      "ts": 1796010364,
-      "zone": "Arathi Basin"
+      "sub": "Arena Gurubashi",
+      "ts": 1796018319,
+      "zone": "La Gran Arena"
     },
     {
       "class": "PRIEST",
-      "level": 41,
-      "name": "Light",
-      "pvp": false,
-      "sub": "Faldir's Cove",
-      "ts": 1796010360,
-      "zone": "Arathi Highlands"
-    },
-    {
-      "class": "SHAMAN",
-      "level": 32,
-      "name": "Javierr",
-      "pvp": false,
-      "sub": "Campamento Dentellada",
-      "ts": 1796010292,
-      "zone": "Los Humedales"
-    },
-    {
-      "class": "HUNTER",
-      "level": 40,
-      "name": "Hungry",
+      "level": 45,
+      "name": "Gordo",
       "pvp": false,
       "sub": "",
-      "ts": 1796010289,
-      "zone": "Tierras Inhóspitas"
+      "ts": 1796017776,
+      "zone": "Uldaman"
     },
     {
-      "class": "SHAMAN",
-      "level": 60,
-      "name": "Lapa",
-      "pvp": true,
+      "class": "DRUID",
+      "level": 38,
+      "name": "Kyori",
+      "pvp": false,
+      "sub": "Cala de Faldir",
+      "ts": 1796017375,
+      "zone": "Tierras Altas de Arathi"
+    },
+    {
+      "class": "DRUID",
+      "level": 46,
+      "name": "Galardriel",
+      "pvp": false,
+      "sub": "El Altar de Zul",
+      "ts": 1796017365,
+      "zone": "Tierras del Interior"
+    },
+    {
+      "class": "DRUID",
+      "level": 38,
+      "name": "Kyori",
+      "pvp": false,
+      "sub": "Cala de Faldir",
+      "ts": 1796016903,
+      "zone": "Tierras Altas de Arathi"
+    },
+    {
+      "class": "ROGUE",
+      "level": 42,
+      "name": "Alita",
+      "pvp": false,
+      "sub": "Camino del Oro Sur",
+      "ts": 1796016343,
+      "zone": "Los Baldíos"
+    },
+    {
+      "class": "DRUID",
+      "level": 37,
+      "name": "Bubumki",
+      "pvp": false,
+      "sub": "Granja Go'shek",
+      "ts": 1796015824,
+      "zone": "Tierras Altas de Arathi"
+    },
+    {
+      "class": "DRUID",
+      "level": 38,
+      "name": "Kyori",
+      "pvp": false,
+      "sub": "Castillo de Stromgarde",
+      "ts": 1796015739,
+      "zone": "Tierras Altas de Arathi"
+    },
+    {
+      "class": "DRUID",
+      "level": 37,
+      "name": "Bubumki",
+      "pvp": false,
       "sub": "",
-      "ts": 1796010273,
-      "zone": "Arathi Basin"
+      "ts": 1796015465,
+      "zone": "Tierras Altas de Arathi"
     },
     {
       "class": "SHAMAN",
@@ -820,7 +838,7 @@
       "name": "Tynchito",
       "pvp": false,
       "sub": "",
-      "ts": 1796010262,
+      "ts": 1796015366,
       "zone": "La Ciudad Anegada"
     },
     {
@@ -829,35 +847,17 @@
       "name": "Luckerr",
       "pvp": false,
       "sub": "",
-      "ts": 1796010238,
+      "ts": 1796015352,
       "zone": "La Ciudad Anegada"
     },
     {
-      "class": "SHAMAN",
-      "level": 32,
-      "name": "Javierr",
+      "class": "DRUID",
+      "level": 37,
+      "name": "Bubumki",
       "pvp": false,
-      "sub": "Campamento Dentellada",
-      "ts": 1796010229,
-      "zone": "Los Humedales"
-    },
-    {
-      "class": "SHAMAN",
-      "level": 60,
-      "name": "Lapa",
-      "pvp": true,
-      "sub": "Farm",
-      "ts": 1796010217,
-      "zone": "Arathi Basin"
-    },
-    {
-      "class": "SHAMAN",
-      "level": 32,
-      "name": "Javierr",
-      "pvp": false,
-      "sub": "Campamento Dentellada",
-      "ts": 1796010136,
-      "zone": "Los Humedales"
+      "sub": "",
+      "ts": 1796015014,
+      "zone": "Laderas de Trabalomas"
     }
   ],
   "archivo": []
