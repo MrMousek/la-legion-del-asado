@@ -2,23 +2,23 @@
   "schema": 1,
   "sample": false,
   "guild": "La Legión del Asado",
-  "generated": 1796025645,
-  "generatedBy": "Señor Carbón",
+  "generated": 1796044154,
+  "generatedBy": "「GM」Mouse",
   "month": "2026-11",
   "rankings": {
     "asador": [
       {
         "class": "PALADIN",
-        "name": "Kelvan",
-        "points": 202
+        "name": "Kelvan Eridani",
+        "points": 205
       },
       {
         "class": "ROGUE",
-        "name": "Facu",
+        "name": "Facu Zink",
         "points": 121
       },
       {
-        "class": "PALADIN",
+        "class": "",
         "name": "Pefeeto",
         "points": 68
       },
@@ -29,42 +29,47 @@
       },
       {
         "class": "DRUID",
-        "name": "Soyun",
+        "name": "Soyun Elissir",
         "points": 50
       },
       {
         "class": "WARRIOR",
-        "name": "Gaha",
-        "points": 35
+        "name": "Gaha Den",
+        "points": 40
+      },
+      {
+        "class": "PRIEST",
+        "name": "Macri Elgato",
+        "points": 40
       },
       {
         "class": "MAGE",
-        "name": "Althaeon",
+        "name": "Althaeon Starweaver",
         "points": 28
       },
       {
         "class": "WARRIOR",
-        "name": "Inrarmir",
+        "name": "Inrarmir Thaldarn",
         "points": 26
       },
       {
         "class": "SHAMAN",
-        "name": "Lapa",
+        "name": "Lapa Bolts",
         "points": 26
       },
       {
         "class": "HUNTER",
-        "name": "Toby",
+        "name": "Toby Bitten",
         "points": 25
       },
       {
         "class": "WARLOCK",
-        "name": "Nasferath",
+        "name": "Nasferath Corax",
         "points": 24
       },
       {
         "class": "SHAMAN",
-        "name": "Tynchito",
+        "name": "Tynchito Enanito",
         "points": 23
       },
       {
@@ -74,55 +79,50 @@
       },
       {
         "class": "HUNTER",
-        "name": "Geralt",
+        "name": "Geralt Ffrivia",
         "points": 21
       },
       {
         "class": "WARRIOR",
-        "name": "Mouse",
+        "name": "Mouse Asado",
         "points": 21
       },
       {
         "class": "DRUID",
-        "name": "Galardriel",
+        "name": "Galardriel Moonwhisper",
         "points": 20
       },
       {
-        "class": "ROGUE",
+        "class": "",
         "name": "Chozen",
         "points": 18
       },
       {
         "class": "ROGUE",
-        "name": "La",
+        "name": "La Rolinga",
         "points": 17
       },
       {
-        "class": "PALADIN",
+        "class": "",
         "name": "Sir",
-        "points": 17
-      },
-      {
-        "class": "DRUID",
-        "name": "Sr",
         "points": 17
       }
     ],
     "rangos": [
       {
         "class": "PALADIN",
-        "name": "Kelvan",
-        "points": 202,
+        "name": "Kelvan Eridani",
+        "points": 205,
         "rank": "Asador"
       },
       {
         "class": "ROGUE",
-        "name": "Facu",
+        "name": "Facu Zink",
         "points": 121,
         "rank": "Asador"
       },
       {
-        "class": "PALADIN",
+        "class": "",
         "name": "Pefeeto",
         "points": 68,
         "rank": "Parrillero"
@@ -135,49 +135,55 @@
       },
       {
         "class": "DRUID",
-        "name": "Soyun",
+        "name": "Soyun Elissir",
         "points": 50,
         "rank": "Carbonero"
       },
       {
         "class": "WARRIOR",
-        "name": "Gaha",
-        "points": 35,
+        "name": "Gaha Den",
+        "points": 40,
+        "rank": "Carbonero"
+      },
+      {
+        "class": "PRIEST",
+        "name": "Macri Elgato",
+        "points": 40,
         "rank": "Carbonero"
       },
       {
         "class": "MAGE",
-        "name": "Althaeon",
+        "name": "Althaeon Starweaver",
         "points": 28,
         "rank": "Carbonero"
       },
       {
         "class": "WARRIOR",
-        "name": "Inrarmir",
+        "name": "Inrarmir Thaldarn",
         "points": 26,
         "rank": "Carbonero"
       },
       {
         "class": "SHAMAN",
-        "name": "Lapa",
+        "name": "Lapa Bolts",
         "points": 26,
         "rank": "Carbonero"
       },
       {
         "class": "HUNTER",
-        "name": "Toby",
+        "name": "Toby Bitten",
         "points": 25,
         "rank": "Carbonero"
       },
       {
         "class": "WARLOCK",
-        "name": "Nasferath",
+        "name": "Nasferath Corax",
         "points": 24,
         "rank": "Carbonero"
       },
       {
         "class": "SHAMAN",
-        "name": "Tynchito",
+        "name": "Tynchito Enanito",
         "points": 23,
         "rank": "Carbonero"
       },
@@ -189,43 +195,37 @@
       },
       {
         "class": "HUNTER",
-        "name": "Geralt",
+        "name": "Geralt Ffrivia",
         "points": 21,
         "rank": "Carbonero"
       },
       {
         "class": "WARRIOR",
-        "name": "Mouse",
+        "name": "Mouse Asado",
         "points": 21,
         "rank": "Carbonero"
       },
       {
         "class": "DRUID",
-        "name": "Galardriel",
+        "name": "Galardriel Moonwhisper",
         "points": 20,
         "rank": "Carbonero"
       },
       {
-        "class": "ROGUE",
+        "class": "",
         "name": "Chozen",
         "points": 18,
         "rank": "Pinche"
       },
       {
         "class": "ROGUE",
-        "name": "La",
+        "name": "La Rolinga",
         "points": 17,
         "rank": "Pinche"
       },
       {
-        "class": "PALADIN",
+        "class": "",
         "name": "Sir",
-        "points": 17,
-        "rank": "Pinche"
-      },
-      {
-        "class": "DRUID",
-        "name": "Sr",
         "points": 17,
         "rank": "Pinche"
       }
@@ -234,335 +234,342 @@
       {
         "class": "PRIEST",
         "deaths": 202,
-        "name": "Gordo"
+        "name": "Gordo Compuu"
       },
       {
         "class": "HUNTER",
         "deaths": 193,
-        "name": "Hungry"
+        "name": "Hungry Byff"
       },
       {
         "class": "WARLOCK",
         "deaths": 187,
-        "name": "Ladry"
+        "name": "Ladry Deposito"
       },
       {
         "class": "DRUID",
         "deaths": 184,
-        "name": "Kyori"
+        "name": "Kyori Kusagami"
       },
       {
         "class": "WARRIOR",
         "deaths": 180,
-        "name": "Inrarmir"
+        "name": "Inrarmir Thaldarn"
       },
       {
         "class": "MAGE",
         "deaths": 157,
-        "name": "Mateo"
+        "name": "Mateo Cruzz"
       },
       {
         "class": "DRUID",
         "deaths": 155,
-        "name": "Lizi"
+        "name": "Lizi Tagliano"
       },
       {
         "class": "MAGE",
-        "deaths": 148,
-        "name": "Luckerr"
+        "deaths": 149,
+        "name": "Luckerr Mario"
       },
       {
         "class": "ROGUE",
         "deaths": 148,
-        "name": "Shimone"
+        "name": "Shimone Quickspring"
       },
       {
         "class": "ROGUE",
         "deaths": 145,
-        "name": "Facu"
+        "name": "Facu Zink"
       },
       {
         "class": "ROGUE",
         "deaths": 142,
-        "name": "La"
+        "name": "La Rolinga"
       },
       {
-        "class": "ROGUE",
+        "class": "",
         "deaths": 137,
         "name": "El"
       },
       {
-        "class": "HUNTER",
+        "class": "",
         "deaths": 130,
         "name": "Morthe"
       },
       {
         "class": "SHAMAN",
         "deaths": 117,
-        "name": "Lapa"
+        "name": "Lapa Bolts"
       },
       {
         "class": "WARLOCK",
         "deaths": 115,
-        "name": "Che"
+        "name": "Che Otario"
       },
       {
         "class": "SHAMAN",
         "deaths": 114,
-        "name": "Javierr"
+        "name": "Javierr Milei"
       },
       {
         "class": "WARLOCK",
         "deaths": 112,
-        "name": "Arcyonarth"
+        "name": "Arcyonarth Shadowheart"
       },
       {
         "class": "WARRIOR",
         "deaths": 111,
-        "name": "Hrafna"
+        "name": "Hrafna Raven"
       },
       {
         "class": "ROGUE",
         "deaths": 110,
-        "name": "Azul"
+        "name": "Azul Shadowdancer"
       },
       {
-        "class": "WARRIOR",
+        "class": "PRIEST",
         "deaths": 98,
-        "name": "Mouse"
+        "name": "Kusanaca San"
       }
     ],
     "carnicero": [
       {
         "class": "DRUID",
         "kills": 675,
-        "name": "Kyori"
+        "name": "Kyori Kusagami"
       },
       {
         "class": "SHAMAN",
         "kills": 586,
-        "name": "Lapa"
+        "name": "Lapa Bolts"
       },
       {
         "class": "PALADIN",
         "kills": 580,
-        "name": "Kelvan"
+        "name": "Kelvan Eridani"
       },
       {
         "class": "ROGUE",
         "kills": 567,
-        "name": "Azul"
+        "name": "Azul Shadowdancer"
       },
       {
         "class": "DRUID",
         "kills": 307,
-        "name": "Lizi"
+        "name": "Lizi Tagliano"
+      },
+      {
+        "class": "PRIEST",
+        "kills": 210,
+        "name": "Kusanaca San"
       },
       {
         "class": "DRUID",
         "kills": 202,
-        "name": "Chucho"
-      },
-      {
-        "class": "PRIEST",
-        "kills": 190,
-        "name": "Kusanaca"
+        "name": "Chucho Cucho"
       },
       {
         "class": "WARRIOR",
         "kills": 187,
-        "name": "Mouse"
+        "name": "Mouse Asado"
       },
       {
         "class": "WARRIOR",
         "kills": 165,
-        "name": "Inrarmir"
+        "name": "Inrarmir Thaldarn"
       },
       {
-        "class": "PALADIN",
+        "class": "",
         "kills": 158,
         "name": "Sir"
       },
       {
         "class": "SHAMAN",
         "kills": 148,
-        "name": "Tynchito"
+        "name": "Tynchito Enanito"
       },
       {
         "class": "DRUID",
         "kills": 127,
-        "name": "Galardriel"
+        "name": "Galardriel Moonwhisper"
       },
       {
         "class": "PALADIN",
         "kills": 116,
-        "name": "Evur"
+        "name": "Evur Dumberr"
       },
       {
         "class": "ROGUE",
         "kills": 116,
-        "name": "Shimone"
+        "name": "Shimone Quickspring"
       },
       {
         "class": "WARRIOR",
         "kills": 116,
-        "name": "Tipo"
+        "name": "Tipo Común"
       },
       {
         "class": "HUNTER",
         "kills": 113,
-        "name": "Sin"
+        "name": "Sin Punteria"
       },
       {
         "class": "PRIEST",
         "kills": 105,
-        "name": "Gordo"
+        "name": "Gordo Compuu"
       },
       {
         "class": "WARRIOR",
         "kills": 105,
-        "name": "Hrafna"
+        "name": "Hrafna Raven"
       },
       {
         "class": "SHAMAN",
         "kills": 100,
-        "name": "Rugo"
+        "name": "Rugo Shm"
       },
       {
         "class": "WARLOCK",
         "kills": 99,
-        "name": "Arcyonarth"
+        "name": "Arcyonarth Shadowheart"
       }
     ],
     "niveles": [
       {
         "class": "SHAMAN",
         "level": 60,
-        "name": "Lapa"
+        "name": "Lapa Bolts"
       },
       {
         "class": "SHAMAN",
         "level": 60,
-        "name": "Cogollo"
+        "name": "Cogollo Chamánico"
       },
       {
         "class": "ROGUE",
         "level": 60,
-        "name": "Ditto"
+        "name": "Ditto Lover"
+      },
+      {
+        "class": "PALADIN",
+        "level": 56,
+        "name": "El Porrero"
       },
       {
         "class": "WARRIOR",
         "level": 56,
-        "name": "Obywan"
+        "name": "Obywan Kenoby"
       },
       {
         "class": "PALADIN",
         "level": 52,
-        "name": "Kelvan"
+        "name": "Kelvan Eridani"
       },
       {
         "class": "WARRIOR",
         "level": 52,
-        "name": "Gaha"
+        "name": "Gaha Den"
+      },
+      {
+        "class": "PRIEST",
+        "level": 52,
+        "name": "Macri Elgato"
       },
       {
         "class": "PRIEST",
         "level": 51,
-        "name": "Esel"
-      },
-      {
-        "class": "PRIEST",
-        "level": 51,
-        "name": "Macri"
+        "name": "Esel Rogui"
       },
       {
         "class": "PALADIN",
         "level": 51,
-        "name": "Sir"
+        "name": "Sir Goldenpelota"
       },
       {
-        "class": "ROGUE",
+        "class": "",
         "level": 50,
         "name": "El"
       },
       {
         "class": "WARLOCK",
         "level": 50,
-        "name": "Nasferath"
+        "name": "Nasferath Corax"
+      },
+      {
+        "class": "",
+        "level": 49,
+        "name": "Sir"
       },
       {
         "class": "HUNTER",
         "level": 49,
-        "name": "Jos"
+        "name": "Jos Eit"
       },
       {
         "class": "ROGUE",
         "level": 49,
-        "name": "Facu"
+        "name": "Facu Zink"
       },
       {
         "class": "SHAMAN",
         "level": 48,
-        "name": "Bob"
+        "name": "Bob Whystan"
       },
       {
         "class": "PALADIN",
         "level": 48,
-        "name": "Rar"
+        "name": "Rar Zip"
       },
       {
         "class": "DRUID",
         "level": 47,
-        "name": "Lizi"
+        "name": "Lizi Tagliano"
       },
       {
         "class": "DRUID",
         "level": 47,
-        "name": "Galardriel"
+        "name": "Galardriel Moonwhisper"
       },
       {
         "class": "PRIEST",
         "level": 47,
-        "name": "Armando"
-      },
-      {
-        "class": "PRIEST",
-        "level": 47,
-        "name": "Fek"
-      },
-      {
-        "class": "MAGE",
-        "level": 47,
-        "name": "Ram"
+        "name": "Armando Malachor"
       }
     ],
     "logros": [
       {
         "class": "WARRIOR",
-        "count": 14,
-        "month": 35,
-        "name": "Gaha",
-        "points": 35
+        "count": 15,
+        "month": 40,
+        "name": "Gaha Den",
+        "points": 40
+      },
+      {
+        "class": "PRIEST",
+        "count": 15,
+        "month": 40,
+        "name": "Macri Elgato",
+        "points": 40
       },
       {
         "class": "MAGE",
         "count": 14,
         "month": 28,
-        "name": "Althaeon",
+        "name": "Althaeon Starweaver",
         "points": 28
       },
       {
         "class": "WARRIOR",
         "count": 11,
         "month": 26,
-        "name": "Inrarmir",
+        "name": "Inrarmir Thaldarn",
         "points": 26
       },
       {
         "class": "SHAMAN",
         "count": 11,
         "month": 23,
-        "name": "Tynchito",
+        "name": "Tynchito Enanito",
         "points": 23
       },
       {
@@ -576,11 +583,11 @@
         "class": "HUNTER",
         "count": 11,
         "month": 21,
-        "name": "Geralt",
+        "name": "Geralt Ffrivia",
         "points": 21
       },
       {
-        "class": "ROGUE",
+        "class": "",
         "count": 9,
         "month": 18,
         "name": "Chozen",
@@ -590,53 +597,53 @@
         "class": "WARLOCK",
         "count": 8,
         "month": 24,
-        "name": "Nasferath",
+        "name": "Nasferath Corax",
         "points": 24
       },
       {
         "class": "ROGUE",
         "count": 8,
         "month": 17,
-        "name": "La",
+        "name": "La Rolinga",
         "points": 17
       },
       {
         "class": "WARRIOR",
         "count": 8,
         "month": 14,
-        "name": "Gerardo",
+        "name": "Gerardo Deriviaa",
         "points": 14
       },
       {
         "class": "PRIEST",
         "count": 8,
         "month": 14,
-        "name": "Sor",
+        "name": "Sor Preson",
         "points": 14
       },
       {
         "class": "PRIEST",
         "count": 8,
         "month": 13,
-        "name": "Kuroh",
+        "name": "Kuroh Xros",
         "points": 13
       },
       {
         "class": "SHAMAN",
         "count": 7,
         "month": 26,
-        "name": "Lapa",
+        "name": "Lapa Bolts",
         "points": 26
       },
       {
-        "class": "PALADIN",
+        "class": "",
         "count": 7,
         "month": 18,
         "name": "Pefeeto",
         "points": 18
       },
       {
-        "class": "PALADIN",
+        "class": "",
         "count": 7,
         "month": 17,
         "name": "Sir",
@@ -646,36 +653,29 @@
         "class": "DRUID",
         "count": 7,
         "month": 17,
-        "name": "Sr",
+        "name": "Sr Kelesir",
         "points": 17
       },
       {
         "class": "HUNTER",
         "count": 6,
         "month": 10,
-        "name": "Donito",
+        "name": "Donito Bonito",
         "points": 10
       },
       {
         "class": "DRUID",
         "count": 6,
         "month": 10,
-        "name": "Galardriel",
+        "name": "Galardriel Moonwhisper",
         "points": 10
       },
       {
         "class": "SHAMAN",
         "count": 5,
         "month": 13,
-        "name": "Rugo",
+        "name": "Rugo Shm",
         "points": 13
-      },
-      {
-        "class": "WARRIOR",
-        "count": 5,
-        "month": 11,
-        "name": "Mouse",
-        "points": 11
       }
     ]
   },
@@ -683,181 +683,181 @@
     {
       "class": "PALADIN",
       "level": 10,
-      "name": "Kelvan",
+      "name": "Kelvan Eridani",
       "ts": 1792629408
     },
     {
       "class": "SHAMAN",
       "level": 20,
-      "name": "Lapa",
+      "name": "Lapa Bolts",
       "ts": 1794011974
     },
     {
       "class": "PALADIN",
       "level": 30,
-      "name": "Kelvan",
+      "name": "Kelvan Eridani",
       "ts": 1794279935
     },
     {
       "class": "SHAMAN",
       "level": 40,
-      "name": "Lapa",
+      "name": "Lapa Bolts",
       "ts": 1794783787
     },
     {
       "class": "SHAMAN",
       "level": 50,
-      "name": "Lapa",
+      "name": "Lapa Bolts",
       "ts": 1795098342
     },
     {
       "class": "SHAMAN",
       "level": 55,
-      "name": "Cogollo",
+      "name": "Cogollo Chamánico",
       "ts": 1795622775
     },
     {
       "class": "SHAMAN",
       "level": 60,
-      "name": "Cogollo",
+      "name": "Cogollo Chamánico",
       "ts": 1795971503
     }
   ],
   "ultimasMuertes": [
     {
-      "class": "WARRIOR",
+      "class": "PRIEST",
       "level": 52,
-      "name": "Gaha",
+      "name": "Macri Elgato",
       "pvp": false,
-      "sub": "Prisión de Alcaz",
-      "ts": 1796020042,
-      "zone": "Prisión de Alcaz"
+      "sub": "Luz de Magma",
+      "ts": 1796043979,
+      "zone": "Las Estepas Ardientes"
     },
     {
-      "class": "DRUID",
-      "level": 46,
-      "name": "Galardriel",
+      "class": "HUNTER",
+      "level": 40,
+      "name": "Mistercap Cap",
       "pvp": false,
       "sub": "",
-      "ts": 1796018950,
-      "zone": "Tierras del Interior"
+      "ts": 1796043911,
+      "zone": "Laderas de Trabalomas"
     },
     {
-      "class": "DRUID",
-      "level": 38,
-      "name": "Kyori",
+      "class": "HUNTER",
+      "level": 40,
+      "name": "Mistercap Cap",
       "pvp": false,
-      "sub": "Liza",
-      "ts": 1796018524,
-      "zone": "Vega de Tuercespina"
+      "sub": "",
+      "ts": 1796043827,
+      "zone": ""
     },
     {
-      "class": "DRUID",
-      "level": 38,
-      "name": "Kyori",
+      "class": "PALADIN",
+      "level": 51,
+      "name": "Sir",
       "pvp": false,
-      "sub": "Arena Gurubashi",
-      "ts": 1796018319,
-      "zone": "La Gran Arena"
+      "sub": "Villa Darrow",
+      "ts": 1796043003,
+      "zone": "Tierras de la Peste del Este"
+    },
+    {
+      "class": "PALADIN",
+      "level": 51,
+      "name": "Sir",
+      "pvp": false,
+      "sub": "",
+      "ts": 1796042853,
+      "zone": ""
+    },
+    {
+      "class": "WARRIOR",
+      "level": 42,
+      "name": "Bartholomew Grimhood",
+      "pvp": false,
+      "sub": "Castillo de Stromgarde",
+      "ts": 1796042816,
+      "zone": "Tierras Altas de Arathi"
+    },
+    {
+      "class": "WARRIOR",
+      "level": 42,
+      "name": "Bartholomew Grimhood",
+      "pvp": false,
+      "sub": "Castillo de Stromgarde",
+      "ts": 1796042419,
+      "zone": "Tierras Altas de Arathi"
     },
     {
       "class": "PRIEST",
-      "level": 45,
-      "name": "Gordo",
+      "level": 51,
+      "name": "Macri Elgato",
       "pvp": false,
-      "sub": "",
-      "ts": 1796017776,
-      "zone": "Uldaman"
+      "sub": "Cresta Vigía",
+      "ts": 1796041269,
+      "zone": "La Garganta de Fuego"
     },
     {
-      "class": "DRUID",
-      "level": 38,
-      "name": "Kyori",
+      "class": "PRIEST",
+      "level": 51,
+      "name": "Macri Elgato",
       "pvp": false,
-      "sub": "Cala de Faldir",
-      "ts": 1796017375,
-      "zone": "Tierras Altas de Arathi"
+      "sub": "Cresta Vigía",
+      "ts": 1796041149,
+      "zone": "La Garganta de Fuego"
     },
     {
-      "class": "DRUID",
-      "level": 46,
-      "name": "Galardriel",
+      "class": "PRIEST",
+      "level": 51,
+      "name": "Macri Elgato",
       "pvp": false,
-      "sub": "El Altar de Zul",
-      "ts": 1796017365,
+      "sub": "Cresta Vigía",
+      "ts": 1796041085,
+      "zone": "La Garganta de Fuego"
+    },
+    {
+      "class": "PALADIN",
+      "level": 51,
+      "name": "Sir",
+      "pvp": false,
+      "sub": "Jintha'Alor",
+      "ts": 1796040990,
       "zone": "Tierras del Interior"
     },
     {
-      "class": "DRUID",
-      "level": 38,
-      "name": "Kyori",
-      "pvp": false,
-      "sub": "Cala de Faldir",
-      "ts": 1796016903,
-      "zone": "Tierras Altas de Arathi"
-    },
-    {
-      "class": "ROGUE",
+      "class": "WARRIOR",
       "level": 42,
-      "name": "Alita",
+      "name": "Bartholomew Grimhood",
       "pvp": false,
-      "sub": "Camino del Oro Sur",
-      "ts": 1796016343,
-      "zone": "Los Baldíos"
+      "sub": "Las Tierras Altas",
+      "ts": 1796036091,
+      "zone": "Montañas de Alterac"
     },
     {
       "class": "DRUID",
-      "level": 37,
-      "name": "Bubumki",
+      "level": 32,
+      "name": "Faek Kzo",
       "pvp": false,
-      "sub": "Granja Go'shek",
-      "ts": 1796015824,
-      "zone": "Tierras Altas de Arathi"
+      "sub": "The Underbelly",
+      "ts": 1796034800,
+      "zone": "City of Dalaran"
+    },
+    {
+      "class": "WARRIOR",
+      "level": 42,
+      "name": "Bartholomew Grimhood",
+      "pvp": false,
+      "sub": "Ruinas de Alterac",
+      "ts": 1796034378,
+      "zone": "Montañas de Alterac"
     },
     {
       "class": "DRUID",
-      "level": 38,
-      "name": "Kyori",
+      "level": 32,
+      "name": "Faek Kzo",
       "pvp": false,
-      "sub": "Castillo de Stromgarde",
-      "ts": 1796015739,
-      "zone": "Tierras Altas de Arathi"
-    },
-    {
-      "class": "DRUID",
-      "level": 37,
-      "name": "Bubumki",
-      "pvp": false,
-      "sub": "",
-      "ts": 1796015465,
-      "zone": "Tierras Altas de Arathi"
-    },
-    {
-      "class": "SHAMAN",
-      "level": 38,
-      "name": "Tynchito",
-      "pvp": false,
-      "sub": "",
-      "ts": 1796015366,
-      "zone": "La Ciudad Anegada"
-    },
-    {
-      "class": "MAGE",
-      "level": 38,
-      "name": "Luckerr",
-      "pvp": false,
-      "sub": "",
-      "ts": 1796015352,
-      "zone": "La Ciudad Anegada"
-    },
-    {
-      "class": "DRUID",
-      "level": 37,
-      "name": "Bubumki",
-      "pvp": false,
-      "sub": "",
-      "ts": 1796015014,
-      "zone": "Laderas de Trabalomas"
+      "sub": "The Underbelly",
+      "ts": 1796034153,
+      "zone": "City of Dalaran"
     }
   ],
   "archivo": []
