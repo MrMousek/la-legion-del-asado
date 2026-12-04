@@ -8,7 +8,7 @@ import random
 from datetime import datetime
 from pathlib import Path
 
-DATA_FILE = Path(__file__).with_name("bracket.json")
+DATA_FILE = Path(__file__).resolve().parent.parent / "data" / "bracket.json"
 MAX_PLAYERS = 30
 
 ROUND_NAMES = {
