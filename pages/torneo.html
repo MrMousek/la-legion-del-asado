@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <title>Los Enanos a las Piñas | La Legión del Asado</title>
+  <style>
+    :root { color-scheme: dark; --bg:#111; --panel:#1b1b1b; --line:#383838; --muted:#aaa; --gold:#d6a64b; --green:#75bd78; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:#eee; font:15px/1.45 system-ui,Segoe UI,Arial,sans-serif; }
+    header { text-align:center; padding:42px 18px 28px; background:linear-gradient(180deg,#29231a,#111); border-bottom:1px solid var(--line); }
+    header .eyebrow { color:var(--gold); text-transform:uppercase; letter-spacing:.18em; font-size:12px; font-weight:700; }
+    h1 { margin:8px 0; font-size:clamp(27px,5vw,44px); line-height:1.1; }
+    header p { margin:8px 0 0; color:#c9c9c9; }
+    main { max-width:1500px; margin:0 auto; padding:26px 18px 50px; }
+    .statusbar { display:flex; flex-wrap:wrap; gap:12px 22px; align-items:center; justify-content:space-between; margin-bottom:22px; }
+    .statusbar strong { color:var(--gold); }
+    #notice { color:var(--muted); font-size:13px; }
+    .champion { display:none; margin:0 auto 26px; max-width:520px; text-align:center; padding:18px; border:1px solid var(--gold); border-radius:12px; background:#282116; }
+    .champion.show { display:block; }
+    .champion .cup { font-size:28px; }
+    .champion h2 { margin:4px 0; color:var(--gold); }
+    .bracket { display:flex; gap:18px; overflow-x:auto; padding:8px 2px 24px; align-items:stretch; }
+    .round { flex:0 0 245px; min-width:245px; }
+    .round h2 { margin:0 0 13px; padding:0 0 10px; border-bottom:1px solid var(--line); font-size:15px; color:var(--gold); text-transform:uppercase; letter-spacing:.06em; }
+    .matches { display:flex; flex-direction:column; gap:12px; }
+    .match { border:1px solid var(--line); border-radius:9px; overflow:hidden; background:var(--panel); }
+    .match-head { display:flex; justify-content:space-between; padding:6px 10px; color:var(--muted); background:#222; font-size:11px; }
+    .player { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:10px; min-height:42px; border-top:1px solid #303030; }
+    .player.winner { color:var(--green); font-weight:700; background:#1c2a1e; }
+    .player.empty { color:#777; font-style:italic; }
+    .check { color:var(--green); font-weight:800; }
+    .bye { padding:8px 10px; color:var(--gold); font-size:12px; border-top:1px solid #303030; }
+    .empty-state { max-width:650px; margin:35px auto; text-align:center; padding:26px; border:1px dashed var(--line); border-radius:12px; color:var(--muted); }
+    footer { text-align:center; padding:18px; color:#777; font-size:12px; border-top:1px solid var(--line); }
+    @media (max-width:600px) { header { padding-top:30px; } main { padding-inline:12px; } .round { flex-basis:220px; min-width:220px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="eyebrow">La Legión del Asado presenta</div>
+    <h1>🥊 LOS ENANOS A LAS PIÑAS</h1>
+    <p>Torneo 1 vs 1 · Enanos nivel 1 · WoW Classic</p>
+  </header>
+
+  <main>
+    <div class="statusbar">
+      <div id="summary">Cargando torneo...</div>
+      <div id="notice">Actualización automática cada 15 segundos</div>
+    </div>
+    <section id="champion" class="champion">
+      <div class="cup">🏆</div>
+      <h2>CAMPEÓN DEL TORNEO</h2>
+      <div id="champion-name"></div>
+    </section>
+    <section id="bracket" class="bracket" aria-label="Cuadro del torneo"></section>
+    <div id="empty" class="empty-state" hidden>
+      El bracket todavía no está publicado. ¡En breve se conocerán los cruces!
+    </div>
+  </main>
+
+  <footer>La Legión del Asado · Los Enanos a las Piñas</footer>
+
+  <script>
+    const JSON_URL = "./bracket.json";
+    const REFRESH_MS = 15000;
+
+    function escapeHtml(value) {
+      return String(value ?? "").replace(/[&<>"']/g, c => ({
+        "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
+      })[c]);
+    }
+
+    function playerRow(name, winner, pending) {
+      const empty = !name;
+      return `<div class="player ${winner ? "winner" : ""} ${empty ? "empty" : ""}">
+        <span>${escapeHtml(name || "Por definir")}</span>
+        ${winner ? '<span class="check">✓</span>' : ""}
+      </div>`;
+    }
+
+    function render(data) {
+      const bracket = document.getElementById("bracket");
+      const empty = document.getElementById("empty");
+      const summary = document.getElementById("summary");
+      const champion = document.getElementById("champion");
+
+      const count = (data.players || []).length;
+      summary.innerHTML = `<strong>${count}/${data.max_players || 30}</strong> participantes · ${
+        data.status === "completed" ? "Torneo finalizado" :
+        data.status === "in_progress" ? "Torneo en curso" : "Inscripciones abiertas"
+      }`;
+
+      if (!data.rounds || !data.rounds.length) {
+        bracket.innerHTML = "";
+        empty.hidden = false;
+        champion.classList.remove("show");
+        return;
+      }
+
+      empty.hidden = true;
+      champion.classList.toggle("show", Boolean(data.champion));
+      document.getElementById("champion-name").textContent = data.champion || "";
+
+      bracket.innerHTML = data.rounds.map(round => `
+        <section class="round">
+          <h2>${escapeHtml(round.name)}</h2>
+          <div class="matches">
+            ${round.matches.map(match => `
+              <article class="match">
+                <div class="match-head">
+                  <span>${escapeHtml(match.id)}</span>
+                  <span>${match.status === "completed" ? "Finalizada" :
+                         match.status === "ready" ? "Enfrentamiento listo" : "Esperando rival"}</span>
+                </div>
+                ${playerRow(match.player1, match.winner === match.player1 && Boolean(match.winner))}
+                ${playerRow(match.player2, match.winner === match.player2 && Boolean(match.winner))}
+                ${match.is_bye ? `<div class="bye">Pase directo a la siguiente ronda</div>` : ""}
+              </article>
+            `).join("")}
+          </div>
+        </section>
+      `).join("");
+    }
+
+    async function loadBracket() {
+      try {
+        const response = await fetch(`${JSON_URL}?t=${Date.now()}`, { cache: "no-store" });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const data = await response.json();
+        render(data);
+        document.getElementById("notice").textContent =
+          `Última actualización: ${data.updated_at ? new Date(data.updated_at).toLocaleString("es-AR") : "—"} · Se actualiza cada 15 segundos`;
+      } catch (error) {
+        document.getElementById("summary").textContent = "No se pudo cargar el bracket.";
+        document.getElementById("notice").textContent = "Verificá que bracket.json esté publicado junto a torneo.html.";
+        console.error(error);
+      }
+    }
+
+    loadBracket();
+    setInterval(loadBracket, REFRESH_MS);
+  </script>
+</body>
+</html>

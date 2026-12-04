@@ -1,0 +1,16 @@
+{
+  "tournament": "Los Enanos a las Piñas",
+  "game": "WoW Classic",
+  "max_players": 30,
+  "status": "registration",
+  "created_at": null,
+  "updated_at": "2026-12-03T22:29:17-03:00",
+  "players": [
+    "Gaha Asado",
+    "Asado Depolenta",
+    "Quemoel Asado",
+    "Latira DeAsado"
+  ],
+  "rounds": [],
+  "champion": null
+}
