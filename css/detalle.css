@@ -163,3 +163,90 @@ ESTILO DETALLE DE ARTÍCULOS
     font-weight: bold;
     color: #ff5555;
 }
+
+
+/* ===== Noticias destacadas y cambios de clases ===== */
+.news-detail .detail-cover {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    margin: 24px auto 18px;
+}
+.news-detail > h1 {
+    text-wrap: balance;
+}
+.news-highlight {
+    margin: 1.8rem 0;
+    padding: 1.15rem 1.35rem;
+    border: 1px solid rgba(255, 111, 0, .35);
+    border-left: 4px solid #ff6f00;
+    border-radius: 10px;
+    background: linear-gradient(110deg, rgba(255,111,0,.13), rgba(255,255,255,.035));
+}
+.news-highlight span {
+    display: block;
+    margin-bottom: .4rem;
+    color: #ffad55;
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+.news-highlight p { margin: 0; }
+.class-change-card {
+    --class-color: #ff6f00;
+    margin: 1.25rem 0;
+    padding: 1.25rem 1.4rem;
+    border: 1px solid rgba(255,255,255,.09);
+    border-left: 5px solid var(--class-color);
+    border-radius: 10px;
+    background: linear-gradient(135deg, rgba(255,255,255,.065), rgba(0,0,0,.2));
+    box-shadow: 0 8px 22px rgba(0,0,0,.18);
+}
+.class-change-card h3 {
+    margin: 0 0 .9rem;
+    padding: 0;
+    color: var(--class-color);
+    font-size: 1.35rem;
+    font-weight: 800;
+}
+.class-change-card ul {
+    margin: 0;
+    padding-left: 1.25rem;
+    list-style: disc;
+}
+.class-change-card li {
+    margin: 0 0 .65rem;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    line-height: 1.6;
+}
+.class-change-card li:last-child { margin-bottom: 0; }
+.class-change-card .developer-note {
+    margin: .5rem 0 .9rem;
+    padding: .7rem .9rem;
+    border-left: 2px solid #6d91bd;
+    border-radius: 0 6px 6px 0;
+    background: rgba(0,0,0,.22);
+    color: #b9c8d9;
+    font-size: .94rem;
+}
+.article-credit {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255,255,255,.12);
+    color: #999;
+    font-size: .85rem;
+}
+.source-link {
+    margin: 1.5rem 0;
+    padding: .9rem 1rem;
+    border-radius: 8px;
+    background: rgba(255,111,0,.08);
+}
+.source-link a { color: #ffad55; }
+@media (max-width: 600px) {
+    .class-change-card { padding: 1rem; }
+    .class-change-card h3 { font-size: 1.2rem; }
+}
