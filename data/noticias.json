@@ -1,5 +1,140 @@
 [
     {
+        "id": "noticia9",
+        "titulo": "WoW Classic Forever: Blizzard prepara una ronda de ajustes para seis clases",
+        "fecha": "2026-12-04T23:00:00",
+        "texto": "Blizzard anunció cambios de balance para Druida, Cazador, Paladín, Sacerdote, Pícaro y Chamán. Los hotfixes se aplicarán en dos tandas: hoy y el lunes 7 de diciembre.",
+        "imagen": "../img/classic-forever.avif",
+        "categoria": "noticia",
+        "contenido": [
+            {
+                "tipo": "parrafo",
+                "texto": "<b>Blizzard anunció una nueva tanda de ajustes de balance para WoW Classic Forever.</b> La decisión llega después de observar el rendimiento de las clases durante las últimas semanas, mientras más jugadores completan la subida hasta nivel 60. Según el equipo, los datos recopilados y los comentarios de la comunidad apuntan a la necesidad de corregir algunos casos que se encuentran por encima o por debajo del rendimiento esperado."
+            },
+            {
+                "tipo": "dato_destacado",
+                "etiqueta": "Implementación",
+                "texto": "Los cambios se desplegarán mediante hotfixes en dos tandas: una durante el día de hoy y otra el lunes 7 de diciembre. Blizzard confirmó que verificará su aplicación en todas las regiones."
+            },
+            {
+                "tipo": "subtitulo",
+                "texto": "Todos los cambios, clase por clase"
+            },
+            {
+                "tipo": "parrafo",
+                "texto": "La actualización alcanza a seis clases. Hay mejoras para especializaciones que necesitan ganar terreno, ajustes defensivos y de amenaza, y reducciones puntuales para controlar el daño que estaba sobresaliendo."
+            },
+            {
+                "tipo": "class_changes",
+                "clase": "Druida",
+                "key": "druid",
+                "color": "#FF7C0A",
+                "cambios": [
+                    "Natural Reaction: la bonificación de Esquivar pasa a 2/4/6/8/10% (antes 1/2/3/4/5%).",
+                    "Thick Hide: la armadura por nivel aumenta a 1/2/3 (antes 0.66/1.33/2).",
+                    "Lacerate: el daño con arma por acumulación aumenta a 20% (antes 10%).",
+                    "Maul: el multiplicador de amenaza baja a 1.2 (antes 1.75).",
+                    "Lacerate — daño con arma: el multiplicador de amenaza pasa a 1.5 (antes 3.33).",
+                    "Lacerate — daño en el tiempo: el multiplicador de amenaza pasa a 2.3 (antes 3.33).",
+                    "Primal Bite: el multiplicador de amenaza pasa a 2.1 (antes 3)."
+                ]
+            },
+            {
+                "tipo": "class_changes",
+                "clase": "Cazador",
+                "key": "hunter",
+                "color": "#AAD372",
+                "notas": [
+                    "Blizzard explica que reducirá el daño de todas las especializaciones de Cazador. El objetivo también es limitar su potencial de ráfaga en JcJ (PvP).",
+                    "La reducción al daño de Summon Hawk corrige un incremento no intencional que había llegado con una corrección anterior."
+                ],
+                "cambios": [
+                    "Strider Kick comparte ahora tiempo de reutilización con Aimed Shot y Multi-Shot. Sus descripciones se actualizarán en un hotfix futuro.",
+                    "Arcane Shot: el daño de todos los rangos se reduce aproximadamente un 30%.",
+                    "Hunter’s Mark: el rango máximo otorga 90 de Poder de Ataque a Distancia (antes 143); los rangos inferiores se ajustan proporcionalmente.",
+                    "Trueshot Aura: el rango máximo otorga 90 de Poder de Ataque a Distancia (antes 100); los rangos inferiores se ajustan proporcionalmente.",
+                    "Lone Wolf: aumenta el daño un 15% mientras el Cazador no tiene mascota (antes 20%).",
+                    "Volley: el tiempo de reutilización pasa a 30 segundos.",
+                    "Summon Hawk: el daño se reduce aproximadamente un 25%."
+                ]
+            },
+            {
+                "tipo": "class_changes",
+                "clase": "Paladín",
+                "key": "paladin",
+                "color": "#F48CBA",
+                "cambios": [
+                    "Righteous Fury: la bonificación a toda la amenaza generada aumenta a 80% (antes 33%).",
+                    "Seal of Fury, Judgement of Fury y Holy Shield: el daño se reduce aproximadamente un 18%.",
+                    "Seal of Fury: ahora convierte el 100% del daño infligido en absorción (antes 50%).",
+                    "Improved Righteous Fury: reduce el daño recibido mientras Righteous Fury está activo en 4/8/12% (antes 3/6/9%).",
+                    "Sagrado — Holy Shock: la sanación base, antes de modificadores, aumenta un 20%.",
+                    "Sagrado — Oath of Light: los beneficios aumentan aproximadamente un 50%."
+                ]
+            },
+            {
+                "tipo": "class_changes",
+                "clase": "Sacerdote",
+                "key": "priest",
+                "color": "#FFFFFF",
+                "cambios": [
+                    "Sombras — Shadow Weaving: aumenta el daño de Sombras del Sacerdote un 3% por acumulación (antes 2%).",
+                    "Sombras — Improved Mind Flay: aumenta el daño de Mind Flay por cada pulso posterior en 18/25% (antes 10/20%)."
+                ]
+            },
+            {
+                "tipo": "class_changes",
+                "clase": "Pícaro",
+                "key": "rogue",
+                "color": "#FFF468",
+                "cambios": [
+                    "Eviscerate: el daño aumenta un 11%.",
+                    "Deadly Poison: el daño aumenta un 35%.",
+                    "Instant Poison: el daño aumenta un 20%.",
+                    "Garrote: el daño aumenta un 18%.",
+                    "Rupture: el daño aumenta un 18%.",
+                    "Asesinato — Mutilate: pasa a infligir el 100% del daño con arma (antes 90%) y causa un 50% más de daño a objetivos envenenados (antes 20%).",
+                    "Combate — Aggression: aumenta el daño de Eviscerate y Sinister Strike en 10/20/30% (antes 5/10/15%).",
+                    "Sutileza — Hemorrhage: inflige 145% de daño con arma (antes 100%); con daga equipada, 210% (antes 145%). También aumenta un 40% el daño de Rupture y Garrote realizado por el Pícaro (antes 15%).",
+                    "Sutileza — Boot Knife: al activarse, también reduce en 10 la Energía necesaria para tu siguiente movimiento finalizador.",
+                    "Sutileza — Death Mark: el límite de daño almacenado aumenta un 50%."
+                ]
+            },
+            {
+                "tipo": "class_changes",
+                "clase": "Chamán",
+                "key": "shaman",
+                "color": "#0070DD",
+                "cambios": [
+                    "Elemental — Call of Thunder: también reduce un 50% el costo de maná de Lightning Bolt y Chain Lightning.",
+                    "Elemental — Lightning Mastery: el tiempo de reutilización se reduce a 2 minutos (antes 3 minutos).",
+                    "Mejora — Maelstrom Weapon: también aumenta la probabilidad de golpe con hechizos en 1/3/5/7/9% y el daño de Lightning Bolt por acumulación de Maelstrom en 3/6/9/12/15%."
+                ]
+            },
+            {
+                "tipo": "subtitulo",
+                "texto": "¿Qué viene después?"
+            },
+            {
+                "tipo": "parrafo",
+                "texto": "Esta no será necesariamente la última intervención de balance. Blizzard adelantó que seguirá evaluando el rendimiento cuando más personajes alcancen nivel 60 y comiencen a equiparse con objetos de distintas fuentes. El equipo comunicará nuevas modificaciones cuando estén definidas."
+            },
+            {
+                "tipo": "parrafo",
+                "texto": "Los ajustes se aplicarán por separado en todas las regiones. La confirmación oficial de cada cambio se publicará en las notas de hotfixes."
+            },
+            {
+                "tipo": "link",
+                "texto": "Consultar la publicación oficial de Blizzard sobre los hotfixes",
+                "url": "https://worldofwarcraft.blizzard.com/en-us/news/24315281/"
+            },
+            {
+                "tipo": "credito",
+                "texto": "Fuente: Blizzard Entertainment — comunicación oficial de ajustes de clases para WoW: Forever. Redacción y organización editorial: La Legión del Asado."
+            }
+        ]
+    },
+    {
         "id": "noticia8",
         "titulo": "¡Nuestro addon ya está disponible en CurseForge!",
         "fecha": "2026-10-20T14:25:00",
@@ -50,124 +185,124 @@
         ]
     },
     {
-    "id": "noticia7",
-    "titulo": "¡Completamos la Gloria del Asaltante de Ny'alotha!",
-    "fecha": "2026-10-03T13:00:00",
-    "texto": "Anoche nos juntamos para completar la Gloria del Asaltante de Ny'alotha y conseguir la montura Parásito sinuoso. ¡Gracias a todos los que se sumaron!",
-    "imagen": "../img/nyalotha_mount.jpg",
-    "categoria": "noticia",
-    "contenido": [
-        {
-            "tipo": "parrafo",
-            "texto": "¡Logro conseguido! Anoche nos juntamos con varios jugadores de la comunidad para completar la <b>Gloria del Asaltante de Ny'alotha</b> y llevarnos la montura <b>Parásito sinuoso</b>."
-        },
-        {
-            "tipo": "parrafo",
-            "texto": "Fue una linda noche para compartir un rato, hacer contenido juntos y seguir conociendo gente de la comunidad. Queremos agradecer especialmente a todos los que se hicieron un lugar y vinieron a participar."
-        },
-        {
-            "tipo": "subtitulo",
-            "texto": "¡Gracias por acompañarnos!"
-        },
-        {
-            "tipo": "parrafo",
-            "texto": "Este fue uno de los primeros eventos que organizamos con la idea de reunir a jugadores de <b>Córdoba y Argentina</b>, y nos alegra mucho ver que de a poco se va sumando más gente."
-        },
-        {
-            "tipo": "blockquote",
-            "texto": "¡Pronto se vienen más eventos, más logros y más juntadas! Gracias por ser parte de La Legión del Asado culiau ❤️"
-        },
-        {
-            "tipo": "link",
-            "texto": "👉 Unirme al Discord de La Legión del Asado",
-            "url": "[https://discord.gg/RsEyM5frhT](https://discord.gg/RsEyM5frhT)"
-        },
-                {
-            "tipo": "link",
-            "texto": "👉 Grupo de WhatsApp Córdoba",
-            "url": "https://chat.whatsapp.com/HRsZskTz7LbDH158aijl4A"
-        }
-    ]
-},
+        "id": "noticia7",
+        "titulo": "¡Completamos la Gloria del Asaltante de Ny'alotha!",
+        "fecha": "2026-10-03T13:00:00",
+        "texto": "Anoche nos juntamos para completar la Gloria del Asaltante de Ny'alotha y conseguir la montura Parásito sinuoso. ¡Gracias a todos los que se sumaron!",
+        "imagen": "../img/nyalotha_mount.jpg",
+        "categoria": "noticia",
+        "contenido": [
+            {
+                "tipo": "parrafo",
+                "texto": "¡Logro conseguido! Anoche nos juntamos con varios jugadores de la comunidad para completar la <b>Gloria del Asaltante de Ny'alotha</b> y llevarnos la montura <b>Parásito sinuoso</b>."
+            },
+            {
+                "tipo": "parrafo",
+                "texto": "Fue una linda noche para compartir un rato, hacer contenido juntos y seguir conociendo gente de la comunidad. Queremos agradecer especialmente a todos los que se hicieron un lugar y vinieron a participar."
+            },
+            {
+                "tipo": "subtitulo",
+                "texto": "¡Gracias por acompañarnos!"
+            },
+            {
+                "tipo": "parrafo",
+                "texto": "Este fue uno de los primeros eventos que organizamos con la idea de reunir a jugadores de <b>Córdoba y Argentina</b>, y nos alegra mucho ver que de a poco se va sumando más gente."
+            },
+            {
+                "tipo": "blockquote",
+                "texto": "¡Pronto se vienen más eventos, más logros y más juntadas! Gracias por ser parte de La Legión del Asado culiau ❤️"
+            },
+            {
+                "tipo": "link",
+                "texto": "👉 Unirme al Discord de La Legión del Asado",
+                "url": "[https://discord.gg/RsEyM5frhT](https://discord.gg/RsEyM5frhT)"
+            },
+            {
+                "tipo": "link",
+                "texto": "👉 Grupo de WhatsApp Córdoba",
+                "url": "https://chat.whatsapp.com/HRsZskTz7LbDH158aijl4A"
+            }
+        ]
+    },
     {
-    "id": "noticia6",
-    "titulo": "¡Gloria del Asaltante de Ny'alotha! Evento por una montura",
-    "fecha": "2026-10-01T15:00:00",
-    "texto": "Este viernes 2 de octubre nos juntamos para completar la Gloria del Asaltante de Ny'alotha y conseguir la montura Parasito sinuoso. Evento pensado especialmente para la comunidad cordobesa de WoW Retail, pero abierto a todos.",
-    "imagen": "../img/nyalotha.png",
-    "categoria": "noticia",
-    "contenido": [
-        {
-            "tipo": "parrafo",
-            "texto": "¡Nos vamos de raid vieja! Este viernes <b>2 de octubre a las 23:00 hs de Argentina</b>, desde <b>La Legión del Asado</b> vamos a organizar una actividad para completar la <b>Gloria del Asaltante de Ny'alotha</b> y conseguir la montura <b>Parásito sinuoso</b>."
-        },
-        {
-            "tipo": "subtitulo",
-            "texto": "¿A quién está dirigido?"
-        },
-        {
-            "tipo": "parrafo",
-            "texto": "La idea principal es reunir a jugadores de <b>Córdoba, Argentina</b> que jueguen <b>World of Warcraft Retail</b>, pero el evento está abierto a cualquier jugador que quiera sumarse. No es necesario vivir en Córdoba para participar."
-        },
-        {
-            "tipo": "subtitulo",
-            "texto": "Requisitos"
-        },
-        {
-            "tipo": "lista",
-            "items": [
-                "🎮 Jugar World of Warcraft Retail",
-                "🛡️ Tener un personaje de nivel 80 o superior",
-                "🌙 Si tenés Midnight, podés participar normalmente",
-                "📜 Si no tenés la expansión Midnight, también podés participar siempre que tengas un personaje nivel 80",
-                "💬 Estar dentro del Discord de La Legión del Asado"
-            ]
-        },
-        {
-            "tipo": "subtitulo",
-            "texto": "Si sos de Córdoba"
-        },
-        {
-            "tipo": "parrafo",
-            "texto": "Si sos de Córdoba, además del Discord podés sumarte opcionalmente a nuestro grupo de WhatsApp de la comunidad cordobesa. Si sos de otra parte de Argentina o LATAM, con estar en el Discord es suficiente."
-        },
-        {
-            "tipo": "subtitulo",
-            "texto": "Detalles del evento"
-        },
-        {
-            "tipo": "lista",
-            "items": [
-                "📅 Fecha: Viernes 2 de octubre",
-                "🕚 Hora: 23:00 hs Argentina",
-                "🎯 Actividad: Gloria del Asaltante de Ny'alotha",
-                "🏆 Recompensa: Montura Parásito sinuoso"
-            ]
-        },
-        {
-            "tipo": "subtitulo",
-            "texto": "¿Cómo participar?"
-        },
-        {
-            "tipo": "parrafo",
-            "texto": "Entrá a nuestro Discord y escribi que venis en el #general-discord. La organización y comunicación del evento se realizará principalmente por Discord."
-        },
-        {
-            "tipo": "link",
-            "texto": "👉 Unirme al Discord de La Legión del Asado",
-            "url": "https://discord.gg/RsEyM5frhT"
-        },
-        {
-            "tipo": "link",
-            "texto": "👉 Grupo de WhatsApp Córdoba",
-            "url": "https://chat.whatsapp.com/HRsZskTz7LbDH158aijl4A"
-        },
-        {
-            "tipo": "blockquote",
-            "texto": "La prioridad es juntarnos, completar el logro y pasarla bien. Si sos de Córdoba, ¡mucho mejor! Y si no, también sos bienvenido."
-        }
-    ]
-},
+        "id": "noticia6",
+        "titulo": "¡Gloria del Asaltante de Ny'alotha! Evento por una montura",
+        "fecha": "2026-10-01T15:00:00",
+        "texto": "Este viernes 2 de octubre nos juntamos para completar la Gloria del Asaltante de Ny'alotha y conseguir la montura Parasito sinuoso. Evento pensado especialmente para la comunidad cordobesa de WoW Retail, pero abierto a todos.",
+        "imagen": "../img/nyalotha.png",
+        "categoria": "noticia",
+        "contenido": [
+            {
+                "tipo": "parrafo",
+                "texto": "¡Nos vamos de raid vieja! Este viernes <b>2 de octubre a las 23:00 hs de Argentina</b>, desde <b>La Legión del Asado</b> vamos a organizar una actividad para completar la <b>Gloria del Asaltante de Ny'alotha</b> y conseguir la montura <b>Parásito sinuoso</b>."
+            },
+            {
+                "tipo": "subtitulo",
+                "texto": "¿A quién está dirigido?"
+            },
+            {
+                "tipo": "parrafo",
+                "texto": "La idea principal es reunir a jugadores de <b>Córdoba, Argentina</b> que jueguen <b>World of Warcraft Retail</b>, pero el evento está abierto a cualquier jugador que quiera sumarse. No es necesario vivir en Córdoba para participar."
+            },
+            {
+                "tipo": "subtitulo",
+                "texto": "Requisitos"
+            },
+            {
+                "tipo": "lista",
+                "items": [
+                    "🎮 Jugar World of Warcraft Retail",
+                    "🛡️ Tener un personaje de nivel 80 o superior",
+                    "🌙 Si tenés Midnight, podés participar normalmente",
+                    "📜 Si no tenés la expansión Midnight, también podés participar siempre que tengas un personaje nivel 80",
+                    "💬 Estar dentro del Discord de La Legión del Asado"
+                ]
+            },
+            {
+                "tipo": "subtitulo",
+                "texto": "Si sos de Córdoba"
+            },
+            {
+                "tipo": "parrafo",
+                "texto": "Si sos de Córdoba, además del Discord podés sumarte opcionalmente a nuestro grupo de WhatsApp de la comunidad cordobesa. Si sos de otra parte de Argentina o LATAM, con estar en el Discord es suficiente."
+            },
+            {
+                "tipo": "subtitulo",
+                "texto": "Detalles del evento"
+            },
+            {
+                "tipo": "lista",
+                "items": [
+                    "📅 Fecha: Viernes 2 de octubre",
+                    "🕚 Hora: 23:00 hs Argentina",
+                    "🎯 Actividad: Gloria del Asaltante de Ny'alotha",
+                    "🏆 Recompensa: Montura Parásito sinuoso"
+                ]
+            },
+            {
+                "tipo": "subtitulo",
+                "texto": "¿Cómo participar?"
+            },
+            {
+                "tipo": "parrafo",
+                "texto": "Entrá a nuestro Discord y escribi que venis en el #general-discord. La organización y comunicación del evento se realizará principalmente por Discord."
+            },
+            {
+                "tipo": "link",
+                "texto": "👉 Unirme al Discord de La Legión del Asado",
+                "url": "https://discord.gg/RsEyM5frhT"
+            },
+            {
+                "tipo": "link",
+                "texto": "👉 Grupo de WhatsApp Córdoba",
+                "url": "https://chat.whatsapp.com/HRsZskTz7LbDH158aijl4A"
+            },
+            {
+                "tipo": "blockquote",
+                "texto": "La prioridad es juntarnos, completar el logro y pasarla bien. Si sos de Córdoba, ¡mucho mejor! Y si no, también sos bienvenido."
+            }
+        ]
+    },
     {
         "id": "noticia5",
         "titulo": "¡Reclutamiento abierto para WoW Classic Forever!",
