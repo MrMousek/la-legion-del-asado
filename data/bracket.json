@@ -2,9 +2,9 @@
   "tournament": "Los Enanos a las Piñas",
   "game": "WoW Classic",
   "max_players": 30,
-  "status": "registration",
+  "status": "in_progress",
   "created_at": null,
-  "updated_at": "2026-12-05T23:26:09-03:00",
+  "updated_at": "2026-12-05T23:42:01-03:00",
   "players": [
     "Gaha Asado",
     "Asado Depolenta",
@@ -21,6 +21,181 @@
     "Asado Economico",
     "Donito Asado"
   ],
-  "rounds": [],
+  "rounds": [
+    {
+      "number": 1,
+      "name": "Octavos de final",
+      "matches": [
+        {
+          "id": "R1M1",
+          "player1": "Asado Depolenta",
+          "player2": null,
+          "winner": "Asado Depolenta",
+          "status": "completed",
+          "is_bye": true,
+          "next_match_id": "R2M1",
+          "next_slot": "player1"
+        },
+        {
+          "id": "R1M2",
+          "player1": "Gato Asado",
+          "player2": null,
+          "winner": "Gato Asado",
+          "status": "completed",
+          "is_bye": true,
+          "next_match_id": "R2M1",
+          "next_slot": "player2"
+        },
+        {
+          "id": "R1M3",
+          "player1": "Quemoel Asado",
+          "player2": "Pendorcho Asado",
+          "winner": null,
+          "status": "ready",
+          "is_bye": false,
+          "next_match_id": "R2M2",
+          "next_slot": "player1"
+        },
+        {
+          "id": "R1M4",
+          "player1": "Donito Asado",
+          "player2": "Asado Economico",
+          "winner": null,
+          "status": "ready",
+          "is_bye": false,
+          "next_match_id": "R2M2",
+          "next_slot": "player2"
+        },
+        {
+          "id": "R1M5",
+          "player1": "Zoltan Asado",
+          "player2": "Kagame Elasado",
+          "winner": null,
+          "status": "ready",
+          "is_bye": false,
+          "next_match_id": "R2M3",
+          "next_slot": "player1"
+        },
+        {
+          "id": "R1M6",
+          "player1": "Hagamoun Asado",
+          "player2": "Gaha Asado",
+          "winner": null,
+          "status": "ready",
+          "is_bye": false,
+          "next_match_id": "R2M3",
+          "next_slot": "player2"
+        },
+        {
+          "id": "R1M7",
+          "player1": "Latira DeAsado",
+          "player2": "Elbardoarg Asado",
+          "winner": null,
+          "status": "ready",
+          "is_bye": false,
+          "next_match_id": "R2M4",
+          "next_slot": "player1"
+        },
+        {
+          "id": "R1M8",
+          "player1": "Travinho Asado",
+          "player2": "Morthe Asado",
+          "winner": null,
+          "status": "ready",
+          "is_bye": false,
+          "next_match_id": "R2M4",
+          "next_slot": "player2"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "Cuartos de final",
+      "matches": [
+        {
+          "id": "R2M1",
+          "player1": "Asado Depolenta",
+          "player2": "Gato Asado",
+          "winner": null,
+          "status": "ready",
+          "is_bye": false,
+          "next_match_id": "R3M1",
+          "next_slot": "player1"
+        },
+        {
+          "id": "R2M2",
+          "player1": null,
+          "player2": null,
+          "winner": null,
+          "status": "pending",
+          "is_bye": false,
+          "next_match_id": "R3M1",
+          "next_slot": "player2"
+        },
+        {
+          "id": "R2M3",
+          "player1": null,
+          "player2": null,
+          "winner": null,
+          "status": "pending",
+          "is_bye": false,
+          "next_match_id": "R3M2",
+          "next_slot": "player1"
+        },
+        {
+          "id": "R2M4",
+          "player1": null,
+          "player2": null,
+          "winner": null,
+          "status": "pending",
+          "is_bye": false,
+          "next_match_id": "R3M2",
+          "next_slot": "player2"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Semifinal",
+      "matches": [
+        {
+          "id": "R3M1",
+          "player1": null,
+          "player2": null,
+          "winner": null,
+          "status": "pending",
+          "is_bye": false,
+          "next_match_id": "R4M1",
+          "next_slot": "player1"
+        },
+        {
+          "id": "R3M2",
+          "player1": null,
+          "player2": null,
+          "winner": null,
+          "status": "pending",
+          "is_bye": false,
+          "next_match_id": "R4M1",
+          "next_slot": "player2"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "name": "Final",
+      "matches": [
+        {
+          "id": "R4M1",
+          "player1": null,
+          "player2": null,
+          "winner": null,
+          "status": "pending",
+          "is_bye": false,
+          "next_match_id": null,
+          "next_slot": null
+        }
+      ]
+    }
+  ],
   "champion": null
 }
