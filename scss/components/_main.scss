@@ -1918,3 +1918,72 @@ SECCIÓN VOTACIÓN GUILD WOW FOREVER
         font-size: 16px;
     }
 }
+  /* Estilos específicos para la página de Reclutamiento de Oficiales */
+        .oficiales-page .slot-badge {
+            background: rgba(255, 111, 0, 0.15);
+            border: 1px solid #FF6F00;
+            color: #ffc107;
+        }
+
+        .oficiales-page .perk-card {
+            background-color: #121212 !important;
+            border: 1px solid rgba(255, 193, 7, 0.25) !important;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .oficiales-page .perk-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(255, 111, 0, 0.2);
+            border-color: #FF6F00 !important;
+        }
+
+        .oficiales-page .perk-icon {
+            font-size: 2.2rem;
+            color: #FF6F00;
+        }
+
+        .oficiales-page .form-card {
+            background-color: #121212;
+            border: 2px solid #FF6F00;
+            box-shadow: 0 0 25px rgba(255, 111, 0, 0.15);
+        }
+
+        .oficiales-page .form-control,
+        .oficiales-page .form-select {
+            background-color: #1B1B1F;
+            border: 1px solid #444;
+            color: #F5F5F5;
+        }
+
+        .oficiales-page .form-control:focus,
+        .oficiales-page .form-select:focus {
+            background-color: #232326;
+            border-color: #FF6F00;
+            color: #FFFFFF;
+            box-shadow: 0 0 0 0.2rem rgba(255, 111, 0, 0.25);
+        }
+
+        .oficiales-page .form-control::placeholder {
+            color: #7a7a85;
+        }
+
+        .oficiales-page .cupo-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #232326;
+            border: 1px solid #FF6F00;
+            padding: 8px 16px;
+            border-radius: 50px;
+            color: #F5F5F5;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .oficiales-page .cupo-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: #25d366;
+            box-shadow: 0 0 8px #25d366;
+        }
