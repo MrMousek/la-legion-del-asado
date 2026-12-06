@@ -4,7 +4,7 @@
   "max_players": 30,
   "status": "registration",
   "created_at": null,
-  "updated_at": "2026-12-05T22:59:25-03:00",
+  "updated_at": "2026-12-05T23:04:21-03:00",
   "players": [
     "Gaha Asado",
     "Asado Depolenta",
@@ -16,7 +16,8 @@
     "Kagame Elasado",
     "Elbardoarg Asado",
     "Travinho Asado",
-    "Hagamoun Asado"
+    "Hagamoun Asado",
+    "Pendorcho Asado"
   ],
   "rounds": [],
   "champion": null
