@@ -4,7 +4,7 @@
   "max_players": 30,
   "status": "in_progress",
   "created_at": null,
-  "updated_at": "2026-12-05T23:42:01-03:00",
+  "updated_at": "2026-12-06T00:14:33-03:00",
   "players": [
     "Gaha Asado",
     "Asado Depolenta",
@@ -19,7 +19,9 @@
     "Hagamoun Asado",
     "Pendorcho Asado",
     "Asado Economico",
-    "Donito Asado"
+    "Donito Asado",
+    "TIpo Asado",
+    "Ataulfo Black"
   ],
   "rounds": [
     {
@@ -28,28 +30,28 @@
       "matches": [
         {
           "id": "R1M1",
-          "player1": "Asado Depolenta",
-          "player2": null,
-          "winner": "Asado Depolenta",
-          "status": "completed",
-          "is_bye": true,
+          "player1": "Kagame Elasado",
+          "player2": "Gato Asado",
+          "winner": null,
+          "status": "ready",
+          "is_bye": false,
           "next_match_id": "R2M1",
           "next_slot": "player1"
         },
         {
           "id": "R1M2",
-          "player1": "Gato Asado",
-          "player2": null,
-          "winner": "Gato Asado",
-          "status": "completed",
-          "is_bye": true,
+          "player1": "Elbardoarg Asado",
+          "player2": "TIpo Asado",
+          "winner": null,
+          "status": "ready",
+          "is_bye": false,
           "next_match_id": "R2M1",
           "next_slot": "player2"
         },
         {
           "id": "R1M3",
-          "player1": "Quemoel Asado",
-          "player2": "Pendorcho Asado",
+          "player1": "Donito Asado",
+          "player2": "Morthe Asado",
           "winner": null,
           "status": "ready",
           "is_bye": false,
@@ -58,7 +60,7 @@
         },
         {
           "id": "R1M4",
-          "player1": "Donito Asado",
+          "player1": "Asado Depolenta",
           "player2": "Asado Economico",
           "winner": null,
           "status": "ready",
@@ -68,8 +70,8 @@
         },
         {
           "id": "R1M5",
-          "player1": "Zoltan Asado",
-          "player2": "Kagame Elasado",
+          "player1": "Latira DeAsado",
+          "player2": "Hagamoun Asado",
           "winner": null,
           "status": "ready",
           "is_bye": false,
@@ -78,8 +80,8 @@
         },
         {
           "id": "R1M6",
-          "player1": "Hagamoun Asado",
-          "player2": "Gaha Asado",
+          "player1": "Gaha Asado",
+          "player2": "Quemoel Asado",
           "winner": null,
           "status": "ready",
           "is_bye": false,
@@ -88,8 +90,8 @@
         },
         {
           "id": "R1M7",
-          "player1": "Latira DeAsado",
-          "player2": "Elbardoarg Asado",
+          "player1": "Zoltan Asado",
+          "player2": "Pendorcho Asado",
           "winner": null,
           "status": "ready",
           "is_bye": false,
@@ -98,8 +100,8 @@
         },
         {
           "id": "R1M8",
-          "player1": "Travinho Asado",
-          "player2": "Morthe Asado",
+          "player1": "Ataulfo Black",
+          "player2": "Travinho Asado",
           "winner": null,
           "status": "ready",
           "is_bye": false,
@@ -114,10 +116,10 @@
       "matches": [
         {
           "id": "R2M1",
-          "player1": "Asado Depolenta",
-          "player2": "Gato Asado",
+          "player1": null,
+          "player2": null,
           "winner": null,
-          "status": "ready",
+          "status": "pending",
           "is_bye": false,
           "next_match_id": "R3M1",
           "next_slot": "player1"
