@@ -4,7 +4,7 @@
   "max_players": 30,
   "status": "registration",
   "created_at": null,
-  "updated_at": "2026-12-05T22:15:57-03:00",
+  "updated_at": "2026-12-05T22:18:49-03:00",
   "players": [
     "Gaha Asado",
     "Asado Depolenta",
@@ -12,7 +12,8 @@
     "Latira DeAsado",
     "Morthe Asado",
     "Zoltan Asado",
-    "Gato Asado"
+    "Gato Asado",
+    "Kagame Elasado"
   ],
   "rounds": [],
   "champion": null
