@@ -2,9 +2,9 @@
   "tournament": "Los Enanos a las Piñas",
   "game": "WoW Classic",
   "max_players": 30,
-  "status": "in_progress",
+  "status": "completed",
   "created_at": null,
-  "updated_at": "2026-12-06T03:40:37-03:00",
+  "updated_at": "2026-12-06T04:01:26-03:00",
   "players": [
     "Gaha Asado",
     "Asado Depolenta",
@@ -164,8 +164,8 @@
           "id": "R3M1",
           "player1": "Gato Asado",
           "player2": "Asado Economico",
-          "winner": null,
-          "status": "ready",
+          "winner": "Asado Economico",
+          "status": "completed",
           "is_bye": false,
           "next_match_id": "R4M1",
           "next_slot": "player1"
@@ -174,8 +174,8 @@
           "id": "R3M2",
           "player1": "Hagamoun Asado",
           "player2": "Pendorcho Asado",
-          "winner": null,
-          "status": "ready",
+          "winner": "Hagamoun Asado",
+          "status": "completed",
           "is_bye": false,
           "next_match_id": "R4M1",
           "next_slot": "player2"
@@ -188,10 +188,10 @@
       "matches": [
         {
           "id": "R4M1",
-          "player1": null,
-          "player2": null,
-          "winner": null,
-          "status": "pending",
+          "player1": "Asado Economico",
+          "player2": "Hagamoun Asado",
+          "winner": "Hagamoun Asado",
+          "status": "completed",
           "is_bye": false,
           "next_match_id": null,
           "next_slot": null
@@ -199,5 +199,5 @@
       ]
     }
   ],
-  "champion": null
+  "champion": "Hagamoun Asado"
 }
