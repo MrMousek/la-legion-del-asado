@@ -29,8 +29,8 @@ def load_data():
         except (json.JSONDecodeError, OSError) as exc:
             print(f"No se pudo leer {DATA_FILE.name}: {exc}")
     return {
-        "tournament": "Los Enanos a las Piñas",
-        "game": "WoW Classic",
+        "tournament": "Los Enanos a las Piñas - Nivel 1 - Inscripción 2 de oro - Enano con apellido Asado",
+        "game": "WoW Classic Forever",
         "max_players": MAX_PLAYERS,
         "status": "registration",
         "created_at": now_iso(),
