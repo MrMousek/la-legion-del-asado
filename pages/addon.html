@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Addon oficial - La Legión del Asado</title>
     <meta name="description"
-        content="Descargá el addon oficial de La Legión del Asado, hecho para WoW Forever y ya en CurseForge para Retail: compañeros cerca en el mapa, Himno Nacional, parrilla de guild, ruleta del fernet, rankings, avisos de muertes, niveles, PvP y pedidos de ayuda en mundo abierto." />
+        content="Descargá el addon oficial de La Legión del Asado, hecho para WoW Forever y también en CurseForge para Retail: Uber Guild para armar grupos, compañeros cerca en el mapa, Himno Nacional, parrilla de guild, ruleta del fernet, rankings, avisos de muertes, niveles, PvP y pedidos de ayuda en mundo abierto." />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <!-- FontAwesome para íconos -->
@@ -76,7 +76,7 @@
                             y con mística de barrio.
                         </p>
                         <div class="mb-3">
-                            <span class="badge text-bg-warning me-1">v0.11.2</span>
+                            <span class="badge text-bg-warning me-1">v0.15.0</span>
                             <span class="badge me-1" style="background:#74ACDF;color:#1B1B1F;">WoW: Forever 1.60.1 · Pensado para este cliente</span>
                             <span class="badge text-bg-success">Retail · Disponible en CurseForge</span>
                         </div>
@@ -94,6 +94,31 @@
                         <p class="small mt-3">¿Dudas o errores? Pasate por nuestro
                             <a href="https://discord.gg/RsEyM5frhT" target="_blank" class="text-warning">Discord</a>.
                         </p>
+                    </section>
+
+                    <!-- NOVEDADES -->
+                    <section class="py-4" id="novedades">
+                        <h2 class="text-warning fw-bold text-center mb-4">Novedades de la v0.15.0</h2>
+                        <div class="row justify-content-center">
+                            <div class="col-lg-9">
+                                <div class="card community-card text-light border-warning rounded-4 p-3">
+                                    <div class="card-body">
+                                        <ul class="mb-0">
+                                            <li class="mb-2"><strong>Uber Guild.</strong> Abrí el botón <strong>Uber Guild</strong> (o escribí <code>/asado uber 5 Minas de la Muerte</code>), elegí un dungeon, raid o evento y lanzá el aviso. A los demás les aparece una tarjeta con el destino, el chofer y los lugares libres (2/5); se suman con un click y vos los invitás sin escribir nada. Si el grupo pasa de 5, se convierte a raid solo. El aviso dura 5 minutos.</li>
+                                            <li class="mb-2"><strong>Normas de la guild.</strong> La primera vez que abras el addon hay que leerlas y tildar cada punto. Hasta que se aceptan, el addon queda inactivo. Las releés cuando quieras con <code>/asado normas</code>.</li>
+                                            <li class="mb-2"><strong>El himno ya no se corta al hacer alt+tab.</strong> Mientras suena, el addon enciende el sonido en segundo plano y lo deja como lo tenías cuando termina.</li>
+                                            <li class="mb-2"><strong>47 variantes de sonido nuevas</strong> para muertes, muertes de compañeros, wipes, bosses, loot épico, niveles, primero de la guild, pedidos de ayuda, búsquedas, comercio y expulsiones. Cada evento elige una al azar. Los audios de SOS, reunión y ruleta también se renovaron.</li>
+                                            <li class="mb-2"><strong>Aviso de expulsión.</strong> Cuando el GM o un oficial expulsa a alguien, toda la guild lo ve en pantalla con su sonido (se puede apagar en Opciones).</li>
+                                            <li class="mb-2"><strong>Estilo pergamino.</strong> Ventana nueva de cuero y papel envejecido, con nombres del color de su clase y un cartel de <strong>SE BUSCA</strong> para los buscados. Si preferís el estilo anterior: <code>/asado tema oscuro</code>.</li>
+                                            <li class="mb-2"><strong>Cafecito.</strong> Si querés darle una mano a la guild, <code>/asado cafecito</code> abre la ventana para invitar un cafecito.</li>
+                                            <li class="mb-2"><strong>Nombres sin duplicados.</strong> Los rankings unen los nombres cortos y completos de un mismo jugador, y los puntos de oficiales con versión vieja se suman al jugador correcto.</li>
+                                            <li class="mb-0"><strong>Arreglos.</strong> Se corrigieron varios errores de la versión de prueba (selector de Uber, aviso de nombres repetidos al dar puntos, audios con formato incorrecto).</li>
+                                        </ul>
+                                        <p class="small mt-3 mb-0"><strong>Al actualizar:</strong> reemplazá la carpeta, <strong>reiniciá el juego</strong> (con <code>/reload</code> no alcanza para los sonidos e imágenes nuevos) y aceptá las normas la primera vez.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </section>
 
                     <!-- QUÉ TRAE -->
@@ -153,7 +178,7 @@
                                 <div class="card feature-card h-100 text-light border-secondary rounded-4 p-3 text-center">
                                     <div class="feature-icon mb-2"><i class="fas fa-volume-high"></i></div>
                                     <h3 class="fs-5 fw-bold">Locutor del Barrio</h3>
-                                    <p class="small mb-0">Sonidos para muertes, wipes, bosses y loot épico. Podés poner los tuyos.</p>
+                                    <p class="small mb-0">Sonidos para muertes, wipes, bosses, loot épico, niveles y más, con varias variantes por evento. Podés poner los tuyos.</p>
                                 </div>
                             </div>
                             <div class="col-md-6 col-lg-3">
@@ -174,7 +199,35 @@
                                 <div class="card feature-card h-100 text-light border-secondary rounded-4 p-3 text-center">
                                     <div class="feature-icon mb-2"><i class="fas fa-music"></i></div>
                                     <h3 class="fs-5 fw-bold">Himno Nacional</h3>
-                                    <p class="small mb-0">Suena solo todos los días a las 00:00 (hora argentina), como en las radios. Y el GM o un oficial lo puede poner cuando quiera.</p>
+                                    <p class="small mb-0">Suena solo todos los días a las 00:00 (hora argentina), como en las radios, y no se corta si hacés alt+tab. Y el GM o un oficial lo puede poner cuando quiera.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-3">
+                                <div class="card feature-card h-100 text-light border-secondary rounded-4 p-3 text-center">
+                                    <div class="feature-icon mb-2"><i class="fas fa-taxi"></i></div>
+                                    <h3 class="fs-5 fw-bold">Uber Guild</h3>
+                                    <p class="small mb-0">Armá un dungeon, una raid o un evento y la guild se suma con un click. Contador de lugares, invitación automática y aviso con sonido.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-3">
+                                <div class="card feature-card h-100 text-light border-secondary rounded-4 p-3 text-center">
+                                    <div class="feature-icon mb-2"><i class="fas fa-scroll"></i></div>
+                                    <h3 class="fs-5 fw-bold">Normas de la guild</h3>
+                                    <p class="small mb-0">Se leen y se aceptan la primera vez. Las podés repasar cuando quieras con <code>/asado normas</code>.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-3">
+                                <div class="card feature-card h-100 text-light border-secondary rounded-4 p-3 text-center">
+                                    <div class="feature-icon mb-2"><i class="fas fa-palette"></i></div>
+                                    <h3 class="fs-5 fw-bold">Estilo pergamino</h3>
+                                    <p class="small mb-0">Ventana de cuero y papel envejecido, nombres con el color de su clase y cartel de SE BUSCA. Se puede volver al estilo anterior.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-3">
+                                <div class="card feature-card h-100 text-light border-secondary rounded-4 p-3 text-center">
+                                    <div class="feature-icon mb-2"><i class="fas fa-user-slash"></i></div>
+                                    <h3 class="fs-5 fw-bold">Aviso de expulsión</h3>
+                                    <p class="small mb-0">Cuando el GM o un oficial expulsa a alguien, toda la guild lo ve en pantalla, con sonido.</p>
                                 </div>
                             </div>
                         </div>
@@ -244,7 +297,7 @@
                                 </div>
                                 <p class="small mt-2">Al lanzamiento de Forever la carpeta puede cambiar. Si no la encontrás, en Battle.net:
                                     Opciones → Mostrar en el explorador.</p>
-                                <p class="small"><strong>Para actualizar:</strong> reemplazá la carpeta por la nueva. Tus datos y opciones se conservan.</p>
+                                <p class="small"><strong>Para actualizar:</strong> reemplazá la carpeta por la nueva y reiniciá el juego. Tus datos y opciones se conservan; la primera vez vas a tener que aceptar las normas de la guild.</p>
                             </div>
                         </div>
                     </section>
@@ -274,6 +327,11 @@
                                              <tr><td><code>/asado reunion [mensaje]</code></td><td>Convoca una reunión PvP con marca dorada durante 10 minutos</td></tr>
                                              <tr><td><code>/asado ir</code></td><td>Marca en tu mapa la ubicación de la última alerta</td></tr>
 <tr><td><code>/asado quien</code></td><td>Abre la lista de quién tiene el addon y con qué versión</td></tr>
+                                            <tr><td><code>/asado uber [5|10|20|40] &lt;contenido&gt;</code></td><td>Avisa a la guild que armás un grupo (ej.: <code>/asado uber 5 Minas de la Muerte</code>). Con <code>uber raid &lt;contenido&gt;</code> armás una raid y con <code>uber cerrar</code> cerrás tu aviso</td></tr>
+                                            <tr><td><code>/asado normas</code></td><td>Muestra las normas de la guild</td></tr>
+                                            <tr><td><code>/asado tema pergamino</code> · <code>oscuro</code></td><td>Cambia el estilo visual de la ventana (después <code>/reload</code>)</td></tr>
+                                            <tr><td><code>/asado cafecito</code></td><td>Abre la ventana para invitar un cafecito a la guild</td></tr>
+                                            <tr><td><code>/asado ayuda</code></td><td>Lista todos los comandos dentro del juego</td></tr>
                                             <tr><td><code>/asado himno stop</code></td><td>Corta el himno (solo para vos)</td></tr>
                                             <tr><td><code>/asado sonido muerte</code> · <code>todos</code></td><td>Prueba un sonido, o todos en orden</td></tr>
                                             <tr><td><code>/asado sync</code></td><td>Le pide a la guild los datos que te falten</td></tr>
@@ -331,8 +389,8 @@
                                         <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAddon">
                                             <div class="accordion-body">
                                                 El addon <strong>no se conecta a internet</strong>. Entre los miembros de la guild que lo tengan
-                                                instalado se comparte, por el canal interno del juego: nivel, muertes (con la zona), bajas PvP y
-                                                puntos. Tu ubicación se comparte según tu configuración y, al pedir ayuda o convocar una reunión PvP, se envía la ubicación puntual de esa alerta.
+                                                instalado se comparte, por el canal interno del juego: nivel, muertes (con la zona), bajas PvP,
+                                                puntos, los avisos de grupo que lances con Uber Guild y si aceptaste las normas. Tu ubicación se comparte según tu configuración y, al pedir ayuda o convocar una reunión PvP, se envía la ubicación puntual de esa alerta.
                                             </div>
                                         </div>
                                     </div>
@@ -390,7 +448,7 @@
                                             <div class="accordion-body">
                                                 Todos los días a las 00:00 (hora argentina) suena solo, con un aviso 5 minutos antes. Además, el GM y los oficiales lo pueden
                                                 poner cuando quieran con <code>/asado himno</code>. Cada uno puede apagarlo en Opciones o cortarlo con
-                                                <code>/asado himno stop</code> (o el botón que aparece mientras suena). No suena en medio de una pelea de jefe.
+                                                <code>/asado himno stop</code> (o el botón que aparece mientras suena). No suena en medio de una pelea de jefe. Si hacés alt+tab no se corta: mientras suena, el addon enciende el sonido en segundo plano y lo devuelve a como lo tenías al terminar.
                                             </div>
                                         </div>
                                     </div>
@@ -425,13 +483,65 @@
                                     <div class="accordion-item">
                                         <h3 class="accordion-header">
                                             <button class="accordion-button collapsed" type="button"
+                                                data-bs-toggle="collapse" data-bs-target="#faqUber">
+                                                ¿Cómo armo un grupo con Uber Guild?
+                                            </button>
+                                        </h3>
+                                        <div id="faqUber" class="accordion-collapse collapse" data-bs-parent="#faqAddon">
+                                            <div class="accordion-body">
+                                                Abrí el botón <strong>Uber Guild</strong> de la ventana (o escribí <code>/asado uber 5 Minas de la Muerte</code>), elegí el contenido, el cupo (5, 10, 20 o 40) y tocá <strong>Lanzar aviso</strong>. Los demás ven una tarjeta con el destino y los lugares libres; cuando alguien se suma, lo invitás automáticamente, y si pasás de 5 el grupo se convierte a raid. El aviso dura 5 minutos y se cierra solo al llenarse; para cerrarlo antes usá <code>/asado uber cerrar</code>. Mientras esperás suena un aviso suave cada tanto.
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="accordion-item">
+                                        <h3 class="accordion-header">
+                                            <button class="accordion-button collapsed" type="button"
+                                                data-bs-toggle="collapse" data-bs-target="#faqNormas">
+                                                ¿Por qué me pide aceptar las normas?
+                                            </button>
+                                        </h3>
+                                        <div id="faqNormas" class="accordion-collapse collapse" data-bs-parent="#faqAddon">
+                                            <div class="accordion-body">
+                                                Para usar el addon hay que leer las normas de la guild y tildar cada punto, una sola vez. Hasta que las aceptes, el addon no envía ni muestra avisos. Si alguna vez cambian las normas, se vuelven a pedir. Las releés con <code>/asado normas</code>.
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="accordion-item">
+                                        <h3 class="accordion-header">
+                                            <button class="accordion-button collapsed" type="button"
+                                                data-bs-toggle="collapse" data-bs-target="#faqTema">
+                                                ¿Cómo vuelvo al estilo anterior de la ventana?
+                                            </button>
+                                        </h3>
+                                        <div id="faqTema" class="accordion-collapse collapse" data-bs-parent="#faqAddon">
+                                            <div class="accordion-body">
+                                                Escribí <code>/asado tema oscuro</code> y después <code>/reload</code>. Para volver al pergamino: <code>/asado tema pergamino</code>. También se cambia desde la pestaña Opciones.
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="accordion-item">
+                                        <h3 class="accordion-header">
+                                            <button class="accordion-button collapsed" type="button"
+                                                data-bs-toggle="collapse" data-bs-target="#faqAltTab">
+                                                Hago alt+tab y el himno se corta
+                                            </button>
+                                        </h3>
+                                        <div id="faqAltTab" class="accordion-collapse collapse" data-bs-parent="#faqAddon">
+                                            <div class="accordion-body">
+                                                Ya no debería pasar: mientras suena el himno, el addon enciende solo la opción <em>Sonido en segundo plano</em> del juego y la deja como la tenías cuando termina. Si querés dejarla siempre activa, tildá <strong>Que el sonido siga al hacer alt+tab</strong> en Opciones, o en el juego en Sistema → Sonido → <em>Reproducir sonido en segundo plano</em>.
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="accordion-item">
+                                        <h3 class="accordion-header">
+                                            <button class="accordion-button collapsed" type="button"
                                                 data-bs-toggle="collapse" data-bs-target="#faq6">
                                                 Lo instalé desde CurseForge y no suenan los sonidos de la guild
                                             </button>
                                         </h3>
                                         <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAddon">
                                             <div class="accordion-body">
-                                                La versión de CurseForge usa sonidos del juego. Para tener los de la guild bajá el
+                                                La descarga directa (.zip) ya trae los sonidos de la guild. Si instalaste desde CurseForge y suenan los del juego, bajá el
                                                 <a href="../descargas/LaLegionDelAsado-Sonidos.zip" class="text-warning" download>pack de sonidos</a>
                                                 y descomprimilo dentro de la carpeta <code>AddOns</code> (se funde con la del addon).
                                                 Después reiniciá el juego y probalos con <code>/asado sonido todos</code>.
